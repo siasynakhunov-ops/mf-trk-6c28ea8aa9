@@ -1,0 +1,1003 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><title>План выручки Якутска 2027</title>
+<style>
+:root{color-scheme:light;--color-bg:#fbfaf7;--color-fg:#1f1e1b;--color-fg-muted:#6a675f;--color-panel:#fff;--color-border-line:#e4e1d8;--color-ok:#2c7a51;--color-bad:#b8402f;
+--font-anthropic-sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;--font-anthropic-serif:Georgia,"Times New Roman",serif;
+--cds-font-size-caption:13px;--cds-font-size-body:15px;--cds-font-size-heading:18px;--cds-font-size-title:26px;--cds-font-weight-medium:600;
+--cds-gap-xs:4px;--cds-gap-sm:8px;--cds-gap-md:16px;--cds-gap-lg:22px;--cds-gap-xl:30px;--cds-pad-lg:18px;--cds-radius:10px;
+--cds-text-secondary:#6a675f;--cds-border:#d9d5ca;--cds-surface-popover:#fff;--cds-shadow-popover:0 6px 20px rgba(0,0,0,.12);
+--cds-chart-grid:#ece9e1;--cds-chart-axis:#a9a599;--cds-chart-muted:#8d897e;--cds-chart-reference:#4a4740}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--color-bg);color:var(--color-fg);font:15px/1.5 var(--font-anthropic-sans);-webkit-text-size-adjust:100%}
+.plan-page{max-width:1180px;margin:0 auto;padding:28px 20px 48px}.plan-foot{margin-top:40px;padding-top:14px;border-top:1px solid var(--color-border-line);font-size:13px;color:var(--color-fg-muted)}
+@media(max-width:600px){.plan-page{padding:16px 12px 32px}:root{--cds-pad-lg:14px;--cds-font-size-title:23px}}
+</style><style>
+.fc{--fc-del:var(--color-fg);font-family:var(--font-anthropic-sans);color:var(--color-fg);display:flex;flex-direction:column;gap:calc(var(--cds-gap-xl)*2)}
+.fc-slide{display:flex;flex-direction:column;gap:var(--cds-gap-lg);min-width:0}
+.fc-eyebrow{margin:0;font-size:var(--cds-font-size-caption);letter-spacing:.06em;text-transform:uppercase;color:var(--color-fg-muted)}
+.fc h1{margin:0;font-family:var(--font-anthropic-serif);font-weight:400;font-size:clamp(28px,4.4vw,40px);line-height:1.1;text-wrap:balance}
+.fc h2{margin:0;font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);line-height:1.2;text-wrap:balance}
+.fc h3{margin:0;font-size:var(--cds-font-size-body);font-weight:var(--cds-font-weight-medium)}
+.fc-lede{margin:0;font-size:var(--cds-font-size-heading);line-height:1.45;max-width:62ch}
+.fc-lede b{font-weight:var(--cds-font-weight-medium);font-variant-numeric:tabular-nums;white-space:nowrap}
+.fc-note{margin:0;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);line-height:1.5;max-width:75ch}
+.fc-tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:var(--cds-gap-md)}
+.fc-tile{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg);display:flex;flex-direction:column;gap:var(--cds-gap-xs);min-width:0}
+.fc-tile .k{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.fc-tile .v{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);font-variant-numeric:tabular-nums;line-height:1.15}
+.fc-tile .v small{font-family:var(--font-anthropic-sans);font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin-left:4px}
+.fc-tile .s{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);font-variant-numeric:tabular-nums;line-height:1.45}
+.fc-up{color:var(--color-ok)}.fc-down{color:var(--color-bad)}
+.fc-two{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:var(--cds-gap-lg)}
+@media (max-width:760px){.fc-two{grid-template-columns:minmax(0,1fr)}}
+.fc-card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg);display:flex;flex-direction:column;gap:var(--cds-gap-sm);min-width:0}
+.fc-legend{display:flex;flex-wrap:wrap;gap:var(--cds-gap-md);font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.fc-legend span{display:inline-flex;align-items:center;gap:6px}
+.fc-sw{width:10px;height:10px;border-radius:2px;display:inline-block}
+.fc-sw.line{height:2px;width:14px;border-radius:0;background:var(--cds-chart-reference)}
+.fc-chart{position:relative;min-height:260px;width:100%}
+.fc-chart.tall{min-height:300px}
+.fc-chart svg{display:block;width:100%;overflow:visible}
+.fc-chart text{fill:var(--cds-text-secondary);font-size:var(--cds-font-size-caption);font-family:var(--font-anthropic-sans)}
+.fc-chart .lbl{fill:var(--color-fg);font-variant-numeric:tabular-nums}
+.fc-chart .grid line{stroke:var(--cds-chart-grid)}
+.fc-tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:var(--cds-radius);padding:8px 10px;font-size:var(--cds-font-size-caption);line-height:1.5;font-variant-numeric:tabular-nums;white-space:nowrap;z-index:5}
+.fc-tip .m{color:var(--cds-text-secondary)}
+.fc-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--cds-gap-sm)}
+.fc-scroll{overflow-x:auto;min-width:0}
+.fc-table{border-collapse:collapse;width:100%;font-size:var(--cds-font-size-caption);font-variant-numeric:tabular-nums}
+.fc-table th,.fc-table td{padding:7px 8px;text-align:right;white-space:nowrap;border-bottom:1px solid var(--color-border-line)}
+.fc-table th{font-weight:var(--cds-font-weight-medium);color:var(--color-fg-muted)}
+.fc-table th:first-child,.fc-table td:first-child{text-align:left;position:sticky;left:0;background:var(--color-panel)}
+.fc-table td.u{font-weight:var(--cds-font-weight-medium)}
+.fc-table td.u span{display:block;font-weight:400;color:var(--color-fg-muted);font-size:11px;white-space:normal;max-width:190px}
+.fc-table tr.tot td{font-weight:var(--cds-font-weight-medium);border-top:2px solid var(--color-border-line)}
+.fc-table td.y{font-weight:var(--cds-font-weight-medium)}
+.fc-table.wrap td{white-space:normal;text-align:left;vertical-align:top}
+.fc-table.wrap td.n{text-align:right;white-space:nowrap}
+.fc-list{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px;font-size:var(--cds-font-size-body);line-height:1.5;max-width:75ch}
+.fc details summary{cursor:pointer;font-size:var(--cds-font-size-body);font-weight:var(--cds-font-weight-medium)}
+.fc details[open] summary{margin-bottom:var(--cds-gap-sm)}
+.fc-fail{color:var(--color-bad);font-size:var(--cds-font-size-caption)}
+.fc-tabs{display:flex;flex-wrap:wrap;gap:var(--cds-gap-xs);border-bottom:1px solid var(--color-border-line)}
+.fc-tabbtn{appearance:none;background:none;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;padding:10px 14px;font:inherit;font-size:var(--cds-font-size-body);color:var(--color-fg-muted);cursor:pointer}
+.fc-tabbtn[aria-selected="true"]{color:var(--color-fg);border-bottom-color:var(--color-fg);font-weight:var(--cds-font-weight-medium)}
+.fc-tabbtn:focus-visible{outline:2px solid var(--color-fg);outline-offset:2px}
+.fc-tab{display:flex;flex-direction:column;gap:calc(var(--cds-gap-xl)*2)}
+.fc-cmp{display:grid;grid-template-columns:1fr auto;gap:6px 16px;font-size:var(--cds-font-size-body);font-variant-numeric:tabular-nums}
+.fc-cmp .n{text-align:right;white-space:nowrap}
+.fc-cmp .t{font-weight:var(--cds-font-weight-medium);border-top:1px solid var(--color-border-line);padding-top:6px}
+.fc-sl{gap:var(--cds-gap-md)}
+.fc-sl-head{display:flex;align-items:baseline;justify-content:space-between;gap:var(--cds-gap-sm)}
+.fc-sl-val{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);font-variant-numeric:tabular-nums}
+.fc-sl-track{position:relative;padding-bottom:22px}
+.fc-range{width:100%;margin:0;accent-color:var(--color-fg);cursor:pointer}
+.fc-sl-scale{position:absolute;left:8px;right:8px;bottom:0;height:16px;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);font-variant-numeric:tabular-nums}
+.fc-sl-scale span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.fc-sl-res{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:var(--cds-gap-md);align-items:end}
+.fc-sl-item{display:flex;flex-direction:column;gap:var(--cds-gap-xs);min-width:0}
+.fc-sl-item .k{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.fc-sl-item .v{font-family:var(--font-anthropic-serif);font-size:var(--cds-font-size-title);font-variant-numeric:tabular-nums;line-height:1.15}
+.fc-sl-item .v small{font-family:var(--font-anthropic-sans);font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin-left:4px}
+.fc-sl-item .s{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);font-variant-numeric:tabular-nums}
+.fc-sl-reset{justify-self:start;appearance:none;background:none;border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:8px 12px;font:inherit;font-size:var(--cds-font-size-caption);color:var(--color-fg);cursor:pointer}
+.fc-sl-reset:focus-visible{outline:2px solid var(--color-fg);outline-offset:2px}
+@media print{.fc-slide+.fc-slide{break-before:page}.fc details{display:block}.fc-tab+.fc-tab{break-before:page}.fc-tabs{display:none}}
+</style><style>.fc-tile .v,.fc-sl-val,.fc-sl-item .v{font-family:var(--font-anthropic-sans);font-weight:600}</style></head>
+<body><main class="plan-page">
+
+<div class="fc" lang="ru">
+<section class="fc-card fc-sl" id="rost">
+  <div class="fc-sl-head">
+    <h3 id="rost-title">Прогноз роста/снижения</h3>
+    <b class="fc-sl-val" data-draw="gval">—</b>
+  </div>
+  <div class="fc-sl-track">
+    <input type="range" class="fc-range" id="growth" min="-20" max="10" step="1" value="0" aria-label="Прогноз роста или снижения выручки 2027, %">
+    <div class="fc-sl-scale" aria-hidden="true"><span style="left:0">−20%</span><span style="left:33.333%">−10%</span><span style="left:66.667%">0</span><span style="left:100%">+10%</span></div>
+  </div>
+  <div class="fc-sl-res">
+    <div class="fc-sl-item" id="rost-base">
+      <span class="k">План без маркетинга</span>
+      <span class="v"><span data-draw="p" data-fmt="mln" data-source="adj_params" data-field="value" data-where="key=tot27">—</span><small>млн ₽</small></span>
+      <span class="s"><span data-draw="p" data-fmt="pct1" data-source="adj_params" data-field="value" data-where="key=g_delta">—</span> млн к расчётному <span data-draw="p" data-fmt="mln" data-source="params" data-field="value" data-where="key=tot27">—</span></span>
+    </div>
+    <div class="fc-sl-item" id="rost-mkt">
+      <span class="k">С планом маркетинга</span>
+      <span class="v"><span data-draw="p" data-fmt="mln" data-source="adj_mkt_params" data-field="value" data-where="key=s_tot27">—</span><small>млн ₽</small></span>
+      <span class="s"><span data-draw="p" data-fmt="pct1" data-source="adj_mkt_params" data-field="value" data-where="key=g_delta">—</span> млн к расчётному <span data-draw="p" data-fmt="mln" data-source="mkt_params" data-field="value" data-where="key=s_tot27">—</span></span>
+    </div>
+    <button type="button" class="fc-sl-reset">Сбросить на 0%</button>
+  </div>
+  <p class="fc-note">Шаг 1%. Бегунок умножает всю выручку 2027 года в обеих вкладках на выбранный процент: итоги, доставку и ресторан, месяцы, пиццерии и недели. Заказы, LFL и средний чек не меняются. Положение бегунка видно только вам и не меняет страницу у коллег.</p>
+</section>
+<div class="fc-tabs" role="tablist" aria-label="Сценарий">
+  <button class="fc-tabbtn" role="tab" id="tabbtn-plan" data-tab="plan" aria-selected="true">План без маркетинга</button>
+  <button class="fc-tabbtn" role="tab" id="tabbtn-marketing" data-tab="marketing" aria-selected="false">С планом маркетинга</button>
+</div>
+<div class="fc-tab" id="plan" role="tabpanel">
+
+<section class="fc-slide" id="itog">
+  <p class="fc-eyebrow">Додо Пицца · Якутск · план выручки 2027 · цены после корректировки</p>
+  <h1 id="title">Выручка сети в 2027 году без маркетинга</h1>
+  <p class="fc-lede">Без локальных акций сеть заработает в 2027 году <b data-draw="p" data-fmt="mln" data-source="adj_params" data-field="value" data-where="key=tot27" class="dash-skeleton">—</b> млн ₽. Это <b data-draw="p" data-fmt="pct" data-source="adj_params" data-field="value" data-where="key=chg27" class="dash-skeleton">—</b> к 2026 году (<b data-draw="p" data-fmt="mln" data-source="adj_params" data-field="value" data-where="key=tot26" class="dash-skeleton">—</b> млн). Цены скорректированы: выручка доставки +3,2%, ресторана +0,9%, это даёт <b data-draw="p" data-fmt="mln" data-source="adj_params" data-field="value" data-where="key=price" class="dash-skeleton">—</b> млн за год. Рост дают Я-10 за полный год и большой зал Я-11 с «Академией пиццы». Старые пиццерии отдают часть гостей новым. Я-10, Я-11 и «Академия» сверены с фактом на 8 декабря.</p>
+
+  <div class="fc-tiles" id="kpi">
+    <div class="fc-tile" id="kpi-total">
+      <span class="k">План 2027 без маркетинга</span>
+      <span class="v"><span data-draw="p" data-fmt="mln" data-source="adj_params" data-field="value" data-where="key=tot27" class="dash-skeleton">—</span><small>млн ₽</small></span>
+      <span class="s">Точность метода ±5%: от <span data-draw="p" data-fmt="mln0" data-source="adj_params" data-field="value" data-where="key=lo">—</span> до <span data-draw="p" data-fmt="mln0" data-source="adj_params" data-field="value" data-where="key=hi">—</span> млн</span>
+    </div>
+    <div class="fc-tile" id="kpi-del">
+      <span class="k">Доставка</span>
+      <span class="v"><span data-draw="p" data-fmt="mln" data-source="adj_params" data-field="value" data-where="key=del27" class="dash-skeleton">—</span><small>млн ₽</small></span>
+      <span class="s"><span data-draw="p" data-fmt="pctc" data-source="adj_params" data-field="value" data-where="key=delchg">—</span> к 2026 · <span data-draw="p" data-fmt="num1" data-source="adj_params" data-field="value" data-where="key=delshare">—</span>% выручки</span>
+    </div>
+    <div class="fc-tile" id="kpi-hall">
+      <span class="k">Ресторан (зал и самовывоз)</span>
+      <span class="v"><span data-draw="p" data-fmt="mln" data-source="adj_params" data-field="value" data-where="key=hall27" class="dash-skeleton">—</span><small>млн ₽</small></span>
+      <span class="s"><span data-draw="p" data-fmt="pctc" data-source="adj_params" data-field="value" data-where="key=hallchg">—</span> к 2026 · залы Я-10, Я-11 и «Академия пиццы»</span>
+    </div>
+    <div class="fc-tile" id="kpi-check">
+      <span class="k">Средний чек 2027</span>
+      <span class="v"><span data-draw="p" data-fmt="int" data-source="adj_params" data-field="value" data-where="key=chk_del27" class="dash-skeleton">—</span><small>₽ доставка</small></span>
+      <span class="s">Зал <span data-draw="p" data-fmt="int" data-source="adj_params" data-field="value" data-where="key=chk_hall27">—</span> ₽ · после корректировки цен (+3,2% и +0,9%)</span>
+    </div>
+  </div>
+
+  <div class="fc-two">
+    <div class="fc-card" id="month-card">
+      <h3>Помесячно: доставка и ресторан, млн ₽</h3>
+      <div class="fc-legend">
+        <span><i class="fc-sw" data-sw="0"></i>Доставка 2027</span>
+        <span><i class="fc-sw" data-sw="1"></i>Ресторан 2027</span>
+        <span><i class="fc-sw line"></i>2026 (декабрь — факт 1–7 + прогноз)</span>
+      </div>
+      <div class="fc-chart tall" data-draw="monthChart" data-source="adj_months"></div>
+    </div>
+    <div class="fc-card" id="bridge-card">
+      <h3>Откуда рост: 2026 → 2027, млн ₽</h3>
+      <p class="fc-note"><span data-draw="p" data-fmt="mln" data-source="adj_params" data-field="value" data-where="key=tot26">—</span> → <span data-draw="p" data-fmt="mln" data-source="adj_params" data-field="value" data-where="key=tot27">—</span>. Зелёное добавляет выручку, красное убавляет.</p>
+      <div class="fc-chart" data-draw="bridge" data-source="adj_bridge"></div>
+    </div>
+  </div>
+</section>
+
+<section class="fc-slide" id="zakazy">
+  <h2 id="zakazy-title">Заказы: like-for-like и рост сети</h2>
+  <p class="fc-lede">Всего сеть примет <b data-draw="p" data-fmt="int" data-source="adj_params" data-field="value" data-where="key=ord27" class="dash-skeleton">—</b> тыс. заказов, это <b data-draw="p" data-fmt="pct" data-source="adj_params" data-field="value" data-where="key=yoy_all27" class="dash-skeleton">—</b> к 2026 году. В старых пиццериях заказов станет меньше: LFL <b data-draw="p" data-fmt="pct" data-source="adj_params" data-field="value" data-where="key=lfl_all27" class="dash-skeleton">—</b>. Без акций заказы продолжают падать, и часть гостей уходит в свои же новые Я-10 и Я-11.</p>
+  <div class="fc-tiles" id="lfl-kpi">
+    <div class="fc-tile" id="lfl-del">
+      <span class="k">LFL доставки, заказы</span>
+      <span class="v"><span data-draw="p" data-fmt="pctc" data-source="adj_params" data-field="value" data-where="key=lfl_del27" class="dash-skeleton">—</span><small>2027</small></span>
+      <span class="s">2026: <span data-draw="p" data-fmt="pctc" data-source="adj_params" data-field="value" data-where="key=lfl_del26">—</span> · 2025: <span data-draw="p" data-fmt="pctc" data-source="adj_params" data-field="value" data-where="key=lfl_del25">—</span></span>
+    </div>
+    <div class="fc-tile" id="lfl-hall">
+      <span class="k">LFL ресторана, заказы</span>
+      <span class="v"><span data-draw="p" data-fmt="pctc" data-source="adj_params" data-field="value" data-where="key=lfl_hall27" class="dash-skeleton">—</span><small>2027</small></span>
+      <span class="s">2026: <span data-draw="p" data-fmt="pctc" data-source="adj_params" data-field="value" data-where="key=lfl_hall26">—</span> · 2025: <span data-draw="p" data-fmt="pctc" data-source="adj_params" data-field="value" data-where="key=lfl_hall25">—</span></span>
+    </div>
+    <div class="fc-tile" id="lfl-all">
+      <span class="k">LFL всех заказов</span>
+      <span class="v"><span data-draw="p" data-fmt="pctc" data-source="adj_params" data-field="value" data-where="key=lfl_all27" class="dash-skeleton">—</span><small>2027</small></span>
+      <span class="s">2026: <span data-draw="p" data-fmt="pctc" data-source="adj_params" data-field="value" data-where="key=lfl_all26">—</span> · 2025: <span data-draw="p" data-fmt="pctc" data-source="adj_params" data-field="value" data-where="key=lfl_all25">—</span></span>
+    </div>
+    <div class="fc-tile" id="yoy-all">
+      <span class="k">Все заказы сети, к прошлому году</span>
+      <span class="v"><span data-draw="p" data-fmt="pctc" data-source="adj_params" data-field="value" data-where="key=yoy_all27" class="dash-skeleton">—</span><small>2027</small></span>
+      <span class="s">2026: <span data-draw="p" data-fmt="pctc" data-source="adj_params" data-field="value" data-where="key=yoy_all26">—</span> · 2025: <span data-draw="p" data-fmt="pctc" data-source="adj_params" data-field="value" data-where="key=yoy_all25">—</span> · с новыми точками</span>
+    </div>
+  </div>
+  <div class="fc-card" id="lfl-card">
+    <h3>Помесячно к тому же месяцу прошлого года, % заказов</h3>
+    <div class="fc-legend">
+      <span><i class="fc-sw" data-sw="0"></i>LFL доставки</span>
+      <span><i class="fc-sw" data-sw="1"></i>LFL ресторана</span>
+      <span><i class="fc-sw" data-sw="2"></i>Все заказы сети</span>
+      <span>Пунктир — план 2027</span>
+    </div>
+    <div class="fc-chart tall" data-draw="lflChart" data-source="lfl"></div>
+  </div>
+  <ul class="fc-list">
+    <li><b>LFL</b> — только пиццерии, которые в этом месяце прошлого года уже работали полгода и больше. В 2027 году это Я-1, Я-2, Я-3, Я-4, Я-6 и Я-7. Я-10 и Я-11 слишком новые, Я-5 закрыта.</li>
+    <li><b>Маркетинга в плане нет.</b> Заказы доставки идут по темпу осени 2026 года без локальных акций, залы — по своему тренду. Цены на число заказов не влияют: корректировка заложена в чек.</li>
+    <li>С октября 2027 года LFL доставки выходит в плюс: Я-10 уже была в базе прошлого года, а Я-2 получает часть зоны Я-11.</li>
+  </ul>
+  <details id="lfl-table">
+    <summary>Таблица по месяцам 2025–2027</summary>
+    <div class="fc-card fc-scroll">
+      <table class="fc-table" data-draw="lflTable" data-source="lfl" data-row-key="period"></table>
+    </div>
+  </details>
+</section>
+
+<section class="fc-slide" id="tochki">
+  <div class="fc-bar">
+    <h2 id="tochki-title">По пиццериям, помесячно</h2>
+    <select class="dash-select unit-mode" id="unit-mode" aria-label="Что показать">
+      <option value="t">Всего</option>
+      <option value="d">Доставка</option>
+      <option value="h">Ресторан</option>
+    </select>
+  </div>
+  <p class="fc-note">Млн ₽. Я-5 закрыта в декабре 2026 года, вся её доставка перешла в Я-11 (в итоге сети за 2026 год Я-5 учтена). Я-11 с декабря возит доставку бывшей зоны Я-5, зал 540 м² с детской комнатой открывается около 20 декабря. «Академия пиццы» показана отдельной строкой. Часть зоны доставки Я-11 передаём Я-2. У Я-1, Я-2 и Я-7 заложен переток гостей в соседние залы Я-10 и Я-11.</p>
+  <div class="fc-card fc-scroll" id="unit-card">
+    <table class="fc-table" data-draw="unitTable" data-source="adj_units" data-row-key="unit"></table>
+  </div>
+</section>
+
+<section class="fc-slide" id="nedeli">
+  <h2 id="nedeli-title">По неделям, понедельник–воскресенье</h2>
+  <p class="fc-note">Млн ₽. Бледные столбцы — неполные недели: первая — только 1–3 января (1 января самый слабый день года), последняя — 27–31 декабря. Неделя 4–10 января выше соседних из-за праздников: в 2026 году праздничная неделя тоже была примерно на пятую часть выше обычных январских. Месяц разложен по дням недели, началу, середине и концу месяца и праздникам по факту 2025–2026 годов.</p>
+  <div class="fc-card" id="week-card">
+    <div class="fc-legend">
+      <span><i class="fc-sw" data-sw="0"></i>Доставка 2027</span>
+      <span><i class="fc-sw" data-sw="1"></i>Ресторан 2027</span>
+      <span><i class="fc-sw line"></i>Факт 2026 той же недели</span>
+      <span>Бледные — неполные недели</span>
+    </div>
+    <div class="fc-chart tall" data-draw="weekChart" data-source="adj_weeks"></div>
+  </div>
+  <details id="week-table">
+    <summary>Таблица по неделям</summary>
+    <div class="fc-card fc-scroll">
+      <table class="fc-table" data-draw="weekTable" data-source="adj_weeks" data-row-key="n"></table>
+    </div>
+  </details>
+</section>
+
+<section class="fc-slide" id="versii">
+  <h2 id="versii-title">Почему прогноз менялся: 1 937,1 → 1 888,5 млн</h2>
+  <p class="fc-lede">Цифры двигались по двум причинам. Первая — менялись условия: убрали маркетинг, добавили цены. Вторая — по Я-10, «Академии» и декабрю пришёл факт, и он оказался ниже прежних оценок. Если считать в одинаковых условиях, факт снизил прогноз на <b>51 млн</b>.</p>
+  <div class="fc-two">
+    <div class="fc-card">
+      <h3>От версии 25 ноября к версии 9 декабря, млн ₽</h3>
+      <div class="fc-cmp">
+        <span>Версия 25.11: акции возвращаются с середины января, цены 2027 без изменений</span><span class="n">1 937,1</span>
+        <span>− убрали маркетинг: этот план считается без акций</span><span class="n fc-down">−40,8</span>
+        <span>+ цены 2027: доставка +3,2%, ресторан +0,9%</span><span class="n fc-up">+43,0</span>
+        <span>− ноябрь–декабрь 2026 по факту: декабрь оказался ниже оценки, и от него ниже конец 2027</span><span class="n fc-down">−14,8</span>
+        <span>− зал Я-10 по факту: 149 тыс. ₽ в день в декабре против 206 тыс. в модели</span><span class="n fc-down">−21,0</span>
+        <span>− «Академия пиццы»: 450 тыс. ₽ в месяц по аналогам в России вместо 1,75 млн</span><span class="n fc-down">−14,8</span>
+        <span>− зал Я-11 откроется около 20 декабря, а не 15-го; округления</span><span class="n fc-down">−0,2</span>
+        <span class="t">Версия 09.12: план без маркетинга</span><span class="n t">1 888,5</span>
+      </div>
+    </div>
+    <div class="fc-card">
+      <h3>Почему рост теперь +7,1%, а не +8,8–10,6%</h3>
+      <ul class="fc-list">
+        <li><b>+10,6%</b> — это был сценарий с маркетингом (1 967,9 млн). Сейчас сопоставимый сценарий — вкладка «С планом маркетинга». <b>+8,8%</b> — версия 25.11 с перезапуском акций.</li>
+        <li>База 2026 года тоже уточнилась: 1 763,7 млн по факту вместо оценки 1 778,5. Декабрь 2026 идёт ниже ожиданий.</li>
+        <li>Остальные допущения сверены с фактом 2024–2026 годов. Доставка сети с Я-10 растёт на 0,5–1% к прошлому году; в плане тренд −2,9% без учёта Я-10 и ночной доставки. Залы старых точек падают на 10–13%; в плане −9% у дальних и −23,5% у центральных с перетоком в Я-10 и Я-11.</li>
+        <li><b>Дальше прогноз меняется раз в месяц</b>, после закрытия месяца, и каждое изменение показывается здесь с расшифровкой.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="fc-slide" id="dopushcheniya">
+  <h2 id="dop-title">Что заложено и насколько это точно</h2>
+  <ul class="fc-list">
+    <li>Отдельно считаются доставка и ресторан, в каждом — число заказов и средний чек.</li>
+    <li>База — факт Dodo IS с января 2024 года по 8 декабря 2026 года по каждой пиццерии. Остаток декабря 2026 — прогноз.</li>
+    <li>Обновлено 9 декабря по факту: доля Я-10 в доставке сети 11,0% (было 11,6%, разница осталась у соседей); зал Я-10 в декабре 149 тыс. ₽ в день — год ниже на 21 млн; «Академия пиццы» 450 тыс. ₽ в месяц по аналогам в России вместо 1,75 млн — ниже на 14,8 млн; зал Я-11 открывается около 20 декабря.</li>
+    <li>Цены скорректированы: выручка доставки +3,2%, ресторана +0,9%. Число заказов от этого в плане не меняется; риск оттока показан ниже.</li>
+    <li>Локальных акций в плане нет весь год. Сценарий с планом маркетинга — во второй вкладке.</li>
+    <li>Ноябрь–декабрь 2027 года пересчитаны от факта: раньше конец 2026 года был оценкой и декабрь получался завышенным.</li>
+  </ul>
+  <div class="fc-card fc-scroll" id="assump-card">
+    <table class="fc-table wrap" data-draw="assump" data-source="adj_params" data-row-key="key"></table>
+  </div>
+  <div class="fc-two">
+    <div class="fc-card fc-scroll" id="sens-card">
+      <h3>Что сильнее всего сдвинет год</h3>
+      <table class="fc-table wrap" data-draw="sens" data-source="adj_params" data-row-key="key"></table>
+    </div>
+    <div class="fc-card fc-scroll" id="bt-card">
+      <h3>Проверка метода на прошлых периодах</h3>
+      <table class="fc-table" data-draw="backtest" data-source="backtest" data-row-key="cut"></table>
+      <p class="fc-note">Метод запускали с прошлых дат и сравнивали с тем, что случилось. Отдельный месяц ошибается до ±10%, год в целом — в пределах ±5%.</p>
+    </div>
+  </div>
+</section>
+
+</div>
+
+<div class="fc-tab" id="marketing" role="tabpanel" hidden>
+<section class="fc-slide" id="mkt-itog">
+  <p class="fc-eyebrow">Сценарий · план выручки отдела маркетинга на 2027 год · цель +7% к заказам сети</p>
+  <h2 id="mkt-title" style="font-size:clamp(26px,4vw,36px)">Выручка с планом маркетинга</h2>
+  <p class="fc-lede">Если локальные акции дадут цель маркетинга +<b data-draw="p" data-fmt="int" data-source="adj_mkt_params" data-field="value" data-where="key=a_g" class="dash-skeleton">—</b>% к заказам сети, сеть заработает <b data-draw="p" data-fmt="mln" data-source="adj_mkt_params" data-field="value" data-where="key=s_tot27" class="dash-skeleton">—</b> млн ₽. Это <b data-draw="p" data-fmt="pct" data-source="adj_mkt_params" data-field="value" data-where="key=s_chg27" class="dash-skeleton">—</b> к 2026 году и на <b data-draw="p" data-fmt="mln" data-source="adj_mkt_params" data-field="value" data-where="key=s_diff" class="dash-skeleton">—</b> млн больше плана без маркетинга.</p>
+  <div class="fc-tiles" id="mkt-kpi">
+    <div class="fc-tile" id="mkt-k-total">
+      <span class="k">Выручка 2027 с маркетингом</span>
+      <span class="v"><span data-draw="p" data-fmt="mln" data-source="adj_mkt_params" data-field="value" data-where="key=s_tot27" class="dash-skeleton">—</span><small>млн ₽</small></span>
+      <span class="s">±5%: от <span data-draw="p" data-fmt="mln0" data-source="adj_mkt_params" data-field="value" data-where="key=s_lo">—</span> до <span data-draw="p" data-fmt="mln0" data-source="adj_mkt_params" data-field="value" data-where="key=s_hi">—</span> млн</span>
+    </div>
+    <div class="fc-tile" id="mkt-k-del">
+      <span class="k">Доставка</span>
+      <span class="v"><span data-draw="p" data-fmt="mln" data-source="adj_mkt_params" data-field="value" data-where="key=s_del27" class="dash-skeleton">—</span><small>млн ₽</small></span>
+      <span class="s"><span data-draw="p" data-fmt="pctc" data-source="adj_mkt_params" data-field="value" data-where="key=s_delchg">—</span> к 2026</span>
+    </div>
+    <div class="fc-tile" id="mkt-k-hall">
+      <span class="k">Ресторан (зал и самовывоз)</span>
+      <span class="v"><span data-draw="p" data-fmt="mln" data-source="adj_mkt_params" data-field="value" data-where="key=s_hall27" class="dash-skeleton">—</span><small>млн ₽</small></span>
+      <span class="s"><span data-draw="p" data-fmt="pctc" data-source="adj_mkt_params" data-field="value" data-where="key=s_hallchg">—</span> к 2026</span>
+    </div>
+    <div class="fc-tile" id="mkt-k-diff">
+      <span class="k">Вклад маркетинга</span>
+      <span class="v"><span data-draw="p" data-fmt="pct1" data-source="adj_mkt_params" data-field="value" data-where="key=s_diff" class="dash-skeleton">—</span><small>млн ₽</small></span>
+      <span class="s">План без маркетинга: <span data-draw="p" data-fmt="mln" data-source="adj_mkt_params" data-field="value" data-where="key=s_base27">—</span> млн</span>
+    </div>
+  </div>
+  <div class="fc-two">
+    <div class="fc-card" id="mkt-month-card">
+      <h3>Помесячно: доставка и ресторан, млн ₽</h3>
+      <div class="fc-legend">
+        <span><i class="fc-sw" data-sw="0"></i>Доставка, с маркетингом</span>
+        <span><i class="fc-sw" data-sw="1"></i>Ресторан, с маркетингом</span>
+        <span><i class="fc-sw line"></i>2026 (декабрь — факт 1–7 + прогноз)</span>
+      </div>
+      <div class="fc-chart tall" data-draw="monthChart" data-source="adj_mkt_months"></div>
+    </div>
+    <div class="fc-card" id="mkt-cmp-card">
+      <h3>Что дают акции за год, млн ₽</h3>
+      <div class="fc-cmp">
+        <span>План без маркетинга</span><span class="n" data-draw="p" data-fmt="mln" data-source="adj_mkt_params" data-field="value" data-where="key=s_base27">—</span>
+        <span>+ выручка от дополнительных заказов</span><span class="n fc-up" data-draw="p" data-fmt="pct1" data-source="adj_mkt_params" data-field="value" data-where="key=s_gain">—</span>
+        <span>− дополнительные локальные скидки</span><span class="n fc-down" data-draw="p" data-fmt="mln" data-source="adj_mkt_params" data-field="value" data-where="key=s_cost">—</span>
+        <span class="t">С планом маркетинга</span><span class="n t" data-draw="p" data-fmt="mln" data-source="adj_mkt_params" data-field="value" data-where="key=s_tot27">—</span>
+      </div>
+      <p class="fc-note">Маркетинг считает от своей базы и получает 2 116,9 млн (1 981,9 до перезапуска акций + 135,0). Здесь их прирост по месяцам наложен на наш план без маркетинга.</p>
+    </div>
+  </div>
+</section>
+
+<section class="fc-slide" id="mkt-zakazy">
+  <h2 id="mkt-zakazy-title">Заказы с планом маркетинга</h2>
+  <p class="fc-lede">Сеть примет <b data-draw="p" data-fmt="int" data-source="adj_mkt_params" data-field="value" data-where="key=s_ord27" class="dash-skeleton">—</b> тыс. заказов. Акции разворачивают доставку в плюс, но залы всё равно теряют заказы.</p>
+  <div class="fc-tiles" id="mkt-lfl-kpi">
+    <div class="fc-tile" id="mkt-lfl_del">
+      <span class="k">LFL доставки, заказы</span>
+      <span class="v"><span data-draw="p" data-fmt="pctc" data-source="adj_mkt_params" data-field="value" data-where="key=s_lfl_del" class="dash-skeleton">—</span><small>2027</small></span>
+      <span class="s">Без маркетинга: <span data-draw="p" data-fmt="pctc" data-source="adj_mkt_params" data-field="value" data-where="key=b_lfl_del">—</span></span>
+    </div>
+    <div class="fc-tile" id="mkt-lfl_hall">
+      <span class="k">LFL ресторана, заказы</span>
+      <span class="v"><span data-draw="p" data-fmt="pctc" data-source="adj_mkt_params" data-field="value" data-where="key=s_lfl_hall" class="dash-skeleton">—</span><small>2027</small></span>
+      <span class="s">Без маркетинга: <span data-draw="p" data-fmt="pctc" data-source="adj_mkt_params" data-field="value" data-where="key=b_lfl_hall">—</span></span>
+    </div>
+    <div class="fc-tile" id="mkt-lfl_all">
+      <span class="k">LFL всех заказов</span>
+      <span class="v"><span data-draw="p" data-fmt="pctc" data-source="adj_mkt_params" data-field="value" data-where="key=s_lfl_all" class="dash-skeleton">—</span><small>2027</small></span>
+      <span class="s">Без маркетинга: <span data-draw="p" data-fmt="pctc" data-source="adj_mkt_params" data-field="value" data-where="key=b_lfl_all">—</span></span>
+    </div>
+    <div class="fc-tile" id="mkt-yoy_all">
+      <span class="k">Все заказы сети, с новыми точками</span>
+      <span class="v"><span data-draw="p" data-fmt="pctc" data-source="adj_mkt_params" data-field="value" data-where="key=s_yoy_all" class="dash-skeleton">—</span><small>2027</small></span>
+      <span class="s">Без маркетинга: <span data-draw="p" data-fmt="pctc" data-source="adj_mkt_params" data-field="value" data-where="key=b_yoy_all">—</span></span>
+    </div>
+  </div>
+  <div class="fc-card" id="mkt-lfl-card">
+    <h3>Помесячно к тому же месяцу прошлого года, % заказов</h3>
+    <div class="fc-legend">
+      <span><i class="fc-sw" data-sw="0"></i>LFL доставки</span>
+      <span><i class="fc-sw" data-sw="1"></i>LFL ресторана</span>
+      <span><i class="fc-sw" data-sw="2"></i>Все заказы сети</span>
+      <span>Пунктир — 2027 с маркетингом</span>
+    </div>
+    <div class="fc-chart tall" data-draw="lflChart" data-source="mkt_lfl"></div>
+  </div>
+</section>
+
+<section class="fc-slide" id="mkt-tochki">
+  <div class="fc-bar">
+    <h2 id="mkt-tochki-title">По пиццериям, помесячно</h2>
+    <select class="dash-select unit-mode" id="unit-mode-mkt" aria-label="Что показать">
+      <option value="t">Всего</option>
+      <option value="d">Доставка</option>
+      <option value="h">Ресторан</option>
+    </select>
+  </div>
+  <p class="fc-note">Млн ₽. Акции действуют во всех пиццериях с одинаковым приростом по месяцам. «Академия пиццы» в акциях не участвует и совпадает с планом без маркетинга.</p>
+  <div class="fc-card fc-scroll" id="mkt-unit-card">
+    <table class="fc-table" data-draw="unitTable" data-source="adj_mkt_units" data-row-key="unit"></table>
+  </div>
+</section>
+
+<section class="fc-slide" id="mkt-nedeli">
+  <h2 id="mkt-nedeli-title">По неделям, понедельник–воскресенье</h2>
+  <p class="fc-note">Млн ₽. Бледные столбцы — неполные недели (1–3 и 27–31 декабря). В подсказке — план без маркетинга той же недели.</p>
+  <div class="fc-card" id="mkt-week-card">
+    <div class="fc-legend">
+      <span><i class="fc-sw" data-sw="0"></i>Доставка, с маркетингом</span>
+      <span><i class="fc-sw" data-sw="1"></i>Ресторан, с маркетингом</span>
+      <span><i class="fc-sw line"></i>Факт 2026 той же недели</span>
+    </div>
+    <div class="fc-chart tall" data-draw="weekChart" data-source="adj_mkt_weeks"></div>
+  </div>
+  <details id="mkt-week-table">
+    <summary>Таблица по неделям</summary>
+    <div class="fc-card fc-scroll">
+      <table class="fc-table" data-draw="weekTable" data-source="adj_mkt_weeks" data-row-key="n"></table>
+    </div>
+  </details>
+</section>
+
+<section class="fc-slide" id="mkt-why">
+  <h2 id="mkt-why-title">Почему раньше маркетинг давал +30,7 млн, а теперь +128 млн</h2>
+  <p class="fc-lede">Старая цифра и новая считают разное. Если сравнивать одинаково — с годом совсем без акций, — старый план давал <b>+71,5 млн</b>, новый даёт <b>+128,0 млн</b>. Разница +56,5 млн складывается из двух причин.</p>
+  <div class="fc-two">
+    <div class="fc-card" id="mkt-why-cmp">
+      <h3>От старого эффекта к новому, млн ₽</h3>
+      <div class="fc-cmp">
+        <span>Прошлая вкладка: сценарий маркетинга к базовому прогнозу</span><span class="n">+30,7</span>
+        <span>+ в базовом прогнозе уже был перезапуск акций с середины января</span><span class="n fc-up">+40,8</span>
+        <span class="t">Старый план к году без акций</span><span class="n t">+71,5</span>
+        <span>+ скидки: раньше вычитали 2,29% со всей выручки, теперь только скидку на акционные заказы</span><span class="n fc-up">+39,4</span>
+        <span>+ больше прирост заказов: цель +7% вместо +6,5%, пик отклика летом</span><span class="n fc-up">+17,1</span>
+        <span class="t">Новый план маркетинга</span><span class="n t">+128,0</span>
+      </div>
+    </div>
+    <div class="fc-card">
+      <h3>Выводы</h3>
+      <ul class="fc-list">
+        <li><b>+30,7 млн занижали эффект акций.</b> Базовый прогноз уже предполагал, что акции вернутся с середины января и доставка выйдет на рынок (LFL −1,5%). Эта часть — 40,8 млн — сидела в базе, а не в сценарии.</li>
+        <li><b>Главная разница — в стоимости акций.</b> Старый расчёт снимал 2,29% со всей выручки сети (−42,8 млн). В новом плане прирост выручки уже за вычетом скидки, а дополнительный локальный дисконт стоит 3,4 млн: скидка идёт только на заказы по акции.</li>
+        <li><b>Прирост заказов больше и лучше распределён.</b> +7% к заказам вместо +6,5%, а отклик выше летом, когда выручка больше: в июле +10% выручки. Отсюда +17,1 млн валового прироста (131,4 против 114,3).</li>
+        <li><b>Риск нового плана — скидки.</b> 3,4 млн реальны, только если акции адресные. В 2025 году локальные скидки стоили 3,3% выручки — это около 60 млн в год (см. ниже).</li>
+      </ul>
+    </div>
+  </div>
+  <div class="fc-two">
+    <div class="fc-card" id="mkt-2025">
+      <h3>Что показал маркетинг 2025 года</h3>
+      <ul class="fc-list">
+        <li><b>Стоимость.</b> Локальные акции шли с декабря 2024 по октябрь 2025 года. Локальные скидки тогда были 3,3% выручки (2,7–4,0% по месяцам, 4–6 млн ₽ в месяц). После отключения — 0,1–0,6%.</li>
+        <li><b>Отдача.</b> Сравнили заказы старых точек (Я-1–Я-4 и зона Я-5) к прошлому году. Пока акции шли, доставка росла на 5,2%, после отключения — на 0,7%; залы −8,7% и −13,2%. Отсюда эффект акций ≈ +2–2,5% заказов (с поправкой на открытие Я-7 — до 6%).</li>
+        <li><b>Итог 2025 года:</b> +2–6% заказов при скидках 3% выручки — акции примерно окупали себя, но почти не добавляли выручки.</li>
+      </ul>
+    </div>
+    <div class="fc-card" id="mkt-real">
+      <h3>Сколько закладывать на маркетинг, млн ₽ за 2027</h3>
+      <div class="fc-cmp">
+        <span>Если акции сработают как в 2025 году</span><span class="n">от −15 до +55</span>
+        <span>Середина этой оценки</span><span class="n">≈ +20</span>
+        <span>План отдела маркетинга (+7% заказов, скидки 3,4 млн)</span><span class="n">+128,0</span>
+      </div>
+      <p class="fc-note">План маркетинга — это цель. Чтобы она сбылась, нужен прирост заказов втрое выше, чем в 2025 году, а скидки — в 15–20 раз ниже. Поэтому в бюджет закладываем план без маркетинга (1 888,5 млн), а маркетинг считаем управляемым резервом и меряем помесячно через контрольную группу.</p>
+    </div>
+  </div>
+</section>
+
+<section class="fc-slide" id="mkt-dop">
+  <h2 id="mkt-dop-title">На чём держится сценарий</h2>
+  <ul class="fc-list">
+    <li>Возвращаются локальные акции. Рабочая цель маркетинга — +7% к заказам сети; в их плане есть и варианты +6% и +8%.</li>
+    <li>Эффект набирается постепенно: в январе 45%, к июню полностью. Летом акции дают больше всего (в июле +10% выручки), зимой меньше (в январе +3,2%).</li>
+    <li>Прирост выручки уже за вычетом локальных скидок. Доля локального дисконта — до 2,9% выручки, сейчас около 0,2%.</li>
+    <li>+7% — это цель, а не измеренный эффект. Проверить её можно только сравнением с контрольной группой без предложения.</li>
+  </ul>
+  <div class="fc-card fc-scroll" id="mkt-assump-card">
+    <table class="fc-table wrap" data-draw="massump" data-source="adj_mkt_params" data-row-key="key"></table>
+  </div>
+</section>
+</div>
+</div>
+
+<p class="plan-foot">Источник: Dodo IS, факт с января 2024 года по 8 декабря 2026 года. План обновлён 9 декабря 2026 года.</p></main>
+<script type="application/json" id="plan-data">{"backtest":[{"cut":"31.03.2026","period":"апр–окт 2026","fc":717.6,"act":734.9,"err":-2.4},{"cut":"30.06.2026","period":"июл–окт 2026","fc":477.6,"act":499.4,"err":-4.4},{"cut":"30.06.2025","period":"июл–дек 2025","fc":763.6,"act":728.3,"err":4.8}],"bridge":[{"step":1,"label":"2026 год","value":1763.75,"kind":"total"},{"step":2,"label":"Я-10 на полный год","value":159.609,"kind":"delta"},{"step":3,"label":"Зал Я-11","value":105.713,"kind":"delta"},{"step":4,"label":"«Академия пиццы»","value":5.063,"kind":"delta"},{"step":5,"label":"Цены: доставка +3,2%, ресторан +0,9%","value":42.991,"kind":"delta"},{"step":6,"label":"Старые точки: тренд заказов и переток в новые","value":-188.643,"kind":"delta"},{"step":7,"label":"2027 год","value":1888.482,"kind":"total"}],"lfl":[{"period":"2025-01","y":2025,"m":1,"label":"Янв 2025","lfl_del":6.6,"lfl_hall":-2.9,"lfl_all":2.3,"yoy_all":34.1,"kind":"факт"},{"period":"2025-02","y":2025,"m":2,"label":"Фев 2025","lfl_del":7.9,"lfl_hall":-11.1,"lfl_all":-1.1,"yoy_all":28.0,"kind":"факт"},{"period":"2025-03","y":2025,"m":3,"label":"Мар 2025","lfl_del":15.6,"lfl_hall":-12.3,"lfl_all":0.4,"yoy_all":29.7,"kind":"факт"},{"period":"2025-04","y":2025,"m":4,"label":"Апр 2025","lfl_del":14.3,"lfl_hall":-12.3,"lfl_all":-0.8,"yoy_all":37.4,"kind":"факт"},{"period":"2025-05","y":2025,"m":5,"label":"Май 2025","lfl_del":8.7,"lfl_hall":-3.5,"lfl_all":1.7,"yoy_all":23.1,"kind":"факт"},{"period":"2025-06","y":2025,"m":6,"label":"Июн 2025","lfl_del":6.7,"lfl_hall":-13.6,"lfl_all":-5.0,"yoy_all":17.2,"kind":"факт"},{"period":"2025-07","y":2025,"m":7,"label":"Июл 2025","lfl_del":-1.4,"lfl_hall":-12.1,"lfl_all":-7.5,"yoy_all":12.9,"kind":"факт"},{"period":"2025-08","y":2025,"m":8,"label":"Авг 2025","lfl_del":8.1,"lfl_hall":-1.1,"lfl_all":2.9,"yoy_all":19.2,"kind":"факт"},{"period":"2025-09","y":2025,"m":9,"label":"Сен 2025","lfl_del":-1.7,"lfl_hall":-10.8,"lfl_all":-7.0,"yoy_all":6.3,"kind":"факт"},{"period":"2025-10","y":2025,"m":10,"label":"Окт 2025","lfl_del":3.8,"lfl_hall":-7.2,"lfl_all":-2.0,"yoy_all":11.5,"kind":"факт"},{"period":"2025-11","y":2025,"m":11,"label":"Ноя 2025","lfl_del":5.8,"lfl_hall":-12.9,"lfl_all":-2.8,"yoy_all":10.3,"kind":"факт"},{"period":"2025-12","y":2025,"m":12,"label":"Дек 2025","lfl_del":11.4,"lfl_hall":-17.5,"lfl_all":-0.9,"yoy_all":12.5,"kind":"факт"},{"period":"2026-01","y":2026,"m":1,"label":"Янв 2026","lfl_del":8.6,"lfl_hall":-14.1,"lfl_all":-1.7,"yoy_all":11.8,"kind":"факт"},{"period":"2026-02","y":2026,"m":2,"label":"Фев 2026","lfl_del":1.7,"lfl_hall":-18.2,"lfl_all":-7.4,"yoy_all":5.2,"kind":"факт"},{"period":"2026-03","y":2026,"m":3,"label":"Мар 2026","lfl_del":1.3,"lfl_hall":-17.5,"lfl_all":-8.2,"yoy_all":-1.0,"kind":"факт"},{"period":"2026-04","y":2026,"m":4,"label":"Апр 2026","lfl_del":5.5,"lfl_hall":-10.3,"lfl_all":-2.3,"yoy_all":-7.4,"kind":"факт"},{"period":"2026-05","y":2026,"m":5,"label":"Май 2026","lfl_del":11.5,"lfl_hall":-18.4,"lfl_all":-5.4,"yoy_all":-7.9,"kind":"факт"},{"period":"2026-06","y":2026,"m":6,"label":"Июн 2026","lfl_del":2.4,"lfl_hall":-16.0,"lfl_all":-7.6,"yoy_all":-7.2,"kind":"факт"},{"period":"2026-07","y":2026,"m":7,"label":"Июл 2026","lfl_del":14.0,"lfl_hall":-7.8,"lfl_all":2.2,"yoy_all":2.0,"kind":"факт"},{"period":"2026-08","y":2026,"m":8,"label":"Авг 2026","lfl_del":2.4,"lfl_hall":-14.2,"lfl_all":-6.6,"yoy_all":-6.3,"kind":"факт"},{"period":"2026-09","y":2026,"m":9,"label":"Сен 2026","lfl_del":6.5,"lfl_hall":-9.3,"lfl_all":-2.4,"yoy_all":-2.4,"kind":"факт"},{"period":"2026-10","y":2026,"m":10,"label":"Окт 2026","lfl_del":-4.6,"lfl_hall":-12.9,"lfl_all":-8.8,"yoy_all":-4.5,"kind":"факт"},{"period":"2026-11","y":2026,"m":11,"label":"Ноя 2026","lfl_del":-9.8,"lfl_hall":-10.6,"lfl_all":-10.1,"yoy_all":-1.8,"kind":"факт 1–24"},{"period":"2027-01","y":2027,"m":1,"label":"Янв 2027","lfl_del":-4.4,"lfl_hall":-15.2,"lfl_all":-9.3,"yoy_all":5.7,"kind":"план"},{"period":"2027-02","y":2027,"m":2,"label":"Фев 2027","lfl_del":-3.9,"lfl_hall":-14.9,"lfl_all":-9.0,"yoy_all":6.5,"kind":"план"},{"period":"2027-03","y":2027,"m":3,"label":"Мар 2027","lfl_del":-4.5,"lfl_hall":-14.9,"lfl_all":-9.6,"yoy_all":7.8,"kind":"план"},{"period":"2027-04","y":2027,"m":4,"label":"Апр 2027","lfl_del":-4.3,"lfl_hall":-15.0,"lfl_all":-9.7,"yoy_all":7.6,"kind":"план"},{"period":"2027-05","y":2027,"m":5,"label":"Май 2027","lfl_del":-4.6,"lfl_hall":-14.8,"lfl_all":-10.0,"yoy_all":8.5,"kind":"план"},{"period":"2027-06","y":2027,"m":6,"label":"Июн 2027","lfl_del":-4.3,"lfl_hall":-15.0,"lfl_all":-10.1,"yoy_all":8.8,"kind":"план"},{"period":"2027-07","y":2027,"m":7,"label":"Июл 2027","lfl_del":-4.4,"lfl_hall":-15.1,"lfl_all":-10.2,"yoy_all":8.7,"kind":"план"},{"period":"2027-08","y":2027,"m":8,"label":"Авг 2027","lfl_del":-4.4,"lfl_hall":-15.1,"lfl_all":-10.3,"yoy_all":8.7,"kind":"план"},{"period":"2027-09","y":2027,"m":9,"label":"Сен 2027","lfl_del":-4.2,"lfl_hall":-14.8,"lfl_all":-10.1,"yoy_all":8.6,"kind":"план"},{"period":"2027-10","y":2027,"m":10,"label":"Окт 2027","lfl_del":-0.2,"lfl_hall":-14.9,"lfl_all":-8.0,"yoy_all":6.4,"kind":"план"},{"period":"2027-11","y":2027,"m":11,"label":"Ноя 2027","lfl_del":2.5,"lfl_hall":-14.0,"lfl_all":-4.9,"yoy_all":2.5,"kind":"план"},{"period":"2027-12","y":2027,"m":12,"label":"Дек 2027","lfl_del":2.3,"lfl_hall":-13.0,"lfl_all":-3.8,"yoy_all":-3.6,"kind":"план"}],"mkt_lfl":[{"period":"2025-01","y":2025,"m":1,"label":"Янв 2025","lfl_del":6.6,"lfl_hall":-2.9,"lfl_all":2.3,"yoy_all":34.1,"kind":"факт"},{"period":"2025-02","y":2025,"m":2,"label":"Фев 2025","lfl_del":7.9,"lfl_hall":-11.1,"lfl_all":-1.1,"yoy_all":28.0,"kind":"факт"},{"period":"2025-03","y":2025,"m":3,"label":"Мар 2025","lfl_del":15.6,"lfl_hall":-12.3,"lfl_all":0.4,"yoy_all":29.7,"kind":"факт"},{"period":"2025-04","y":2025,"m":4,"label":"Апр 2025","lfl_del":14.3,"lfl_hall":-12.3,"lfl_all":-0.8,"yoy_all":37.4,"kind":"факт"},{"period":"2025-05","y":2025,"m":5,"label":"Май 2025","lfl_del":8.7,"lfl_hall":-3.5,"lfl_all":1.7,"yoy_all":23.1,"kind":"факт"},{"period":"2025-06","y":2025,"m":6,"label":"Июн 2025","lfl_del":6.7,"lfl_hall":-13.6,"lfl_all":-5.0,"yoy_all":17.2,"kind":"факт"},{"period":"2025-07","y":2025,"m":7,"label":"Июл 2025","lfl_del":-1.4,"lfl_hall":-12.1,"lfl_all":-7.5,"yoy_all":12.9,"kind":"факт"},{"period":"2025-08","y":2025,"m":8,"label":"Авг 2025","lfl_del":8.1,"lfl_hall":-1.1,"lfl_all":2.9,"yoy_all":19.2,"kind":"факт"},{"period":"2025-09","y":2025,"m":9,"label":"Сен 2025","lfl_del":-1.7,"lfl_hall":-10.8,"lfl_all":-7.0,"yoy_all":6.3,"kind":"факт"},{"period":"2025-10","y":2025,"m":10,"label":"Окт 2025","lfl_del":3.8,"lfl_hall":-7.2,"lfl_all":-2.0,"yoy_all":11.5,"kind":"факт"},{"period":"2025-11","y":2025,"m":11,"label":"Ноя 2025","lfl_del":5.8,"lfl_hall":-12.9,"lfl_all":-2.8,"yoy_all":10.3,"kind":"факт"},{"period":"2025-12","y":2025,"m":12,"label":"Дек 2025","lfl_del":11.4,"lfl_hall":-17.5,"lfl_all":-0.9,"yoy_all":12.5,"kind":"факт"},{"period":"2026-01","y":2026,"m":1,"label":"Янв 2026","lfl_del":8.6,"lfl_hall":-14.1,"lfl_all":-1.7,"yoy_all":11.8,"kind":"факт"},{"period":"2026-02","y":2026,"m":2,"label":"Фев 2026","lfl_del":1.7,"lfl_hall":-18.2,"lfl_all":-7.4,"yoy_all":5.2,"kind":"факт"},{"period":"2026-03","y":2026,"m":3,"label":"Мар 2026","lfl_del":1.3,"lfl_hall":-17.5,"lfl_all":-8.2,"yoy_all":-1.0,"kind":"факт"},{"period":"2026-04","y":2026,"m":4,"label":"Апр 2026","lfl_del":5.5,"lfl_hall":-10.3,"lfl_all":-2.3,"yoy_all":-7.4,"kind":"факт"},{"period":"2026-05","y":2026,"m":5,"label":"Май 2026","lfl_del":11.5,"lfl_hall":-18.4,"lfl_all":-5.4,"yoy_all":-7.9,"kind":"факт"},{"period":"2026-06","y":2026,"m":6,"label":"Июн 2026","lfl_del":2.4,"lfl_hall":-16.0,"lfl_all":-7.6,"yoy_all":-7.2,"kind":"факт"},{"period":"2026-07","y":2026,"m":7,"label":"Июл 2026","lfl_del":14.0,"lfl_hall":-7.8,"lfl_all":2.2,"yoy_all":2.0,"kind":"факт"},{"period":"2026-08","y":2026,"m":8,"label":"Авг 2026","lfl_del":2.4,"lfl_hall":-14.2,"lfl_all":-6.6,"yoy_all":-6.3,"kind":"факт"},{"period":"2026-09","y":2026,"m":9,"label":"Сен 2026","lfl_del":6.5,"lfl_hall":-9.3,"lfl_all":-2.4,"yoy_all":-2.4,"kind":"факт"},{"period":"2026-10","y":2026,"m":10,"label":"Окт 2026","lfl_del":-4.6,"lfl_hall":-12.9,"lfl_all":-8.8,"yoy_all":-4.5,"kind":"факт"},{"period":"2026-11","y":2026,"m":11,"label":"Ноя 2026","lfl_del":-9.8,"lfl_hall":-10.6,"lfl_all":-10.1,"yoy_all":-1.8,"kind":"факт 1–24"},{"period":"2027-01","y":2027,"m":1,"label":"Янв 2027","lfl_del":-1.3,"lfl_hall":-12.5,"lfl_all":-6.4,"yoy_all":9.1,"kind":"сценарий"},{"period":"2027-02","y":2027,"m":2,"label":"Фев 2027","lfl_del":-0.4,"lfl_hall":-11.8,"lfl_all":-5.6,"yoy_all":10.4,"kind":"сценарий"},{"period":"2027-03","y":2027,"m":3,"label":"Мар 2027","lfl_del":0.6,"lfl_hall":-10.4,"lfl_all":-4.9,"yoy_all":13.5,"kind":"сценарий"},{"period":"2027-04","y":2027,"m":4,"label":"Апр 2027","lfl_del":2.0,"lfl_hall":-9.4,"lfl_all":-3.8,"yoy_all":14.7,"kind":"сценарий"},{"period":"2027-05","y":2027,"m":5,"label":"Май 2027","lfl_del":2.2,"lfl_hall":-8.8,"lfl_all":-3.7,"yoy_all":16.2,"kind":"сценарий"},{"period":"2027-06","y":2027,"m":6,"label":"Июн 2027","lfl_del":4.4,"lfl_hall":-7.3,"lfl_all":-2.0,"yoy_all":18.7,"kind":"сценарий"},{"period":"2027-07","y":2027,"m":7,"label":"Июл 2027","lfl_del":5.4,"lfl_hall":-6.4,"lfl_all":-1.0,"yoy_all":19.8,"kind":"сценарий"},{"period":"2027-08","y":2027,"m":8,"label":"Авг 2027","lfl_del":3.7,"lfl_hall":-7.9,"lfl_all":-2.7,"yoy_all":17.9,"kind":"сценарий"},{"period":"2027-09","y":2027,"m":9,"label":"Сен 2027","lfl_del":2.6,"lfl_hall":-8.8,"lfl_all":-3.7,"yoy_all":16.4,"kind":"сценарий"},{"period":"2027-10","y":2027,"m":10,"label":"Окт 2027","lfl_del":6.8,"lfl_hall":-8.9,"lfl_all":-1.5,"yoy_all":13.9,"kind":"сценарий"},{"period":"2027-11","y":2027,"m":11,"label":"Ноя 2027","lfl_del":10.2,"lfl_hall":-7.5,"lfl_all":2.2,"yoy_all":10.2,"kind":"сценарий"},{"period":"2027-12","y":2027,"m":12,"label":"Дек 2027","lfl_del":10.0,"lfl_hall":-6.4,"lfl_all":3.4,"yoy_all":3.7,"kind":"сценарий"}],"mkt_months":[{"m":1,"mon":"Янв","del27":109.103,"hall27":47.946,"tot27":157.049,"del26":102.339,"hall26":40.77,"tot26":143.108,"tot25":113.407,"tot24":80.969,"chg":9.7,"fact26":"факт","base27":152.245,"diff":4.803},{"m":2,"mon":"Фев","del27":100.976,"hall27":46.984,"tot27":147.96,"del26":94.342,"hall26":38.913,"tot26":133.255,"tot25":111.381,"tot24":83.706,"chg":11.0,"fact26":"факт","base27":142.87,"diff":5.09},{"m":3,"mon":"Мар","del27":108.406,"hall27":62.487,"tot27":170.893,"del26":99.765,"hall26":50.372,"tot26":150.138,"tot25":138.755,"tot24":102.835,"chg":13.8,"fact26":"факт","base27":162.546,"diff":8.348},{"m":4,"mon":"Апр","del27":99.025,"hall27":60.358,"tot27":159.382,"del26":90.016,"hall26":47.98,"tot26":137.996,"tot25":132.822,"tot24":94.748,"chg":15.5,"fact26":"факт","base27":149.745,"diff":9.638},{"m":5,"mon":"Май","del27":103.241,"hall27":71.839,"tot27":175.08,"del26":93.468,"hall26":56.934,"tot26":150.402,"tot25":146.407,"tot24":111.469,"chg":16.4,"fact26":"факт","base27":163.83,"diff":11.25},{"m":6,"mon":"Июн","del27":100.671,"hall27":74.31,"tot27":174.981,"del26":89.503,"hall26":57.661,"tot26":147.163,"tot25":144.915,"tot24":117.381,"chg":18.9,"fact26":"факт","base27":160.801,"diff":14.18},{"m":7,"mon":"Июл","del27":107.683,"hall27":81.586,"tot27":189.269,"del26":94.756,"hall26":62.683,"tot26":157.439,"tot25":137.874,"tot24":118.16,"chg":20.2,"fact26":"факт","base27":172.148,"diff":17.122},{"m":8,"mon":"Авг","del27":101.985,"hall27":77.809,"tot27":179.794,"del26":91.171,"hall26":60.692,"tot26":151.863,"tot25":145.792,"tot24":117.264,"chg":18.4,"fact26":"факт","base27":166.131,"diff":13.663},{"m":9,"mon":"Сен","del27":92.03,"hall27":69.932,"tot27":161.962,"del26":83.277,"hall26":55.518,"tot26":138.795,"tot25":127.964,"tot24":116.117,"chg":16.7,"fact26":"факт","base27":151.483,"diff":10.479},{"m":10,"mon":"Окт","del27":100.681,"hall27":63.711,"tot27":164.392,"del26":93.972,"hall26":50.54,"tot26":144.512,"tot25":134.051,"tot24":113.062,"chg":13.8,"fact26":"факт","base27":153.848,"diff":10.544},{"m":11,"mon":"Ноя","del27":107.46,"hall27":48.17,"tot27":155.63,"del26":99.887,"hall26":40.387,"tot26":140.274,"tot25":129.631,"tot24":110.238,"chg":10.9,"fact26":"факт","base27":145.053,"diff":10.577},{"m":12,"mon":"Дек","del27":133.915,"hall27":46.131,"tot27":180.046,"del26":124.46,"hall26":44.344,"tot26":168.804,"tot25":159.308,"tot24":128.532,"chg":6.7,"fact26":"факт 1–7 + прогноз","base27":167.782,"diff":12.265}],"mkt_params":[{"key":"s_tot27","label":"Выручка 2027 с планом маркетинга","value":2016.44,"unit":"млн ₽","why":""},{"key":"s_chg27","label":"Рост к 2026","value":14.3,"unit":"%","why":""},{"key":"s_base27","label":"План без маркетинга","value":1888.482,"unit":"млн ₽","why":""},{"key":"s_diff","label":"Вклад маркетинга","value":127.958,"unit":"млн ₽","why":""},{"key":"s_del27","label":"Доставка","value":1265.177,"unit":"млн ₽","why":""},{"key":"s_hall27","label":"Ресторан","value":751.263,"unit":"млн ₽","why":""},{"key":"s_delchg","label":"Рост доставки","value":9.4,"unit":"%","why":""},{"key":"s_hallchg","label":"Рост ресторана","value":23.8,"unit":"%","why":""},{"key":"s_gain","label":"Выручка от дополнительных заказов","value":131.37,"unit":"млн ₽","why":""},{"key":"s_cost","label":"Дополнительные локальные скидки","value":3.411,"unit":"млн ₽","why":""},{"key":"s_lo","label":"Нижняя граница (−5%)","value":1915.618,"unit":"млн ₽","why":""},{"key":"s_hi","label":"Верхняя граница (+5%)","value":2117.262,"unit":"млн ₽","why":""},{"key":"s_uplift","label":"Прирост выручки от маркетинга","value":6.8,"unit":"%","why":""},{"key":"s_ord27","label":"Заказов сети 2027","value":1616,"unit":"тыс.","why":""},{"key":"s_lfl_del","label":"","value":4.0,"unit":"%","why":""},{"key":"b_lfl_del","label":"","value":-2.7,"unit":"%","why":""},{"key":"s_lfl_hall","label":"","value":-8.7,"unit":"%","why":""},{"key":"b_lfl_hall","label":"","value":-14.8,"unit":"%","why":""},{"key":"s_lfl_all","label":"","value":-2.4,"unit":"%","why":""},{"key":"b_lfl_all","label":"","value":-8.7,"unit":"%","why":""},{"key":"s_yoy_all","label":"","value":13.8,"unit":"%","why":""},{"key":"b_yoy_all","label":"","value":6.3,"unit":"%","why":""},{"key":"a_g","label":"Цель по заказам сети","value":7,"unit":"%","why":"Рабочий вариант плана маркетинга: +7% к заказам сети (варианты +6% и +8%)"},{"key":"a_u","label":"Прирост выручки за год","value":6.8,"unit":"%","why":"Уже после локального дисконта; по месяцам — как в плане маркетинга"},{"key":"a_ramp","label":"Разгон акций","value":45,"unit":"% эффекта в январе","why":"Январь 45%, февраль 60%, март 75%, апрель 85%, май 90%, с июня полностью"},{"key":"a_peak","label":"Пик отклика","value":10.0,"unit":"% выручки в июле","why":"Летом акции дают больше всего, зимой меньше (январь +3,2%)"},{"key":"a_disc","label":"Дополнительные локальные скидки","value":3.411,"unit":"млн ₽ за год","why":"Доля локального дисконта до 2,9% выручки; сейчас ≈0,2%"},{"key":"a_theirs","label":"Их план для сравнения","value":2116.9,"unit":"млн ₽","why":"Свой расчёт маркетинга: 1 981,9 до перезапуска + 135,0 от маркетинга. Их база выше нашей на 93,4 млн: мягче тренд старых точек, «Академия» и зал Я-10 у них не обновлены по факту"}],"mkt_units":[{"unit":"Я-1","note":"","d1":9.39,"h1":3.367,"t1":12.756,"d2":8.781,"h2":3.212,"t2":11.993,"d3":9.25,"h3":4.331,"t3":13.581,"d4":7.903,"h4":3.804,"t4":11.707,"d5":8.714,"h5":4.575,"t5":13.289,"d6":9.053,"h6":5.401,"t6":14.455,"d7":10.116,"h7":5.955,"t7":16.071,"d8":9.252,"h8":5.725,"t8":14.977,"d9":8.703,"h9":4.66,"t9":13.363,"d10":8.969,"h10":4.121,"t10":13.09,"d11":9.767,"h11":3.175,"t11":12.942,"d12":11.734,"h12":3.392,"t12":15.125,"d27":111.632,"h27":51.717,"y27":163.35,"y26":168.507,"y25":184.994,"chg":-3.1,"base27":152.917},{"unit":"Я-2","note":"+ часть зоны Я-11, ≈3,5 млн в мес","d1":14.689,"h1":3.855,"t1":18.544,"d2":14.163,"h2":3.808,"t2":17.971,"d3":14.898,"h3":4.846,"t3":19.744,"d4":14.432,"h4":4.819,"t4":19.251,"d5":13.957,"h5":5.864,"t5":19.821,"d6":13.586,"h6":5.618,"t6":19.204,"d7":13.993,"h7":6.531,"t7":20.525,"d8":13.431,"h8":6.063,"t8":19.495,"d9":11.948,"h9":5.253,"t9":17.201,"d10":13.676,"h10":4.832,"t10":18.508,"d11":14.811,"h11":3.657,"t11":18.468,"d12":18.582,"h12":3.562,"t12":22.143,"d27":172.166,"h27":58.708,"y27":230.874,"y26":208.919,"y25":224.806,"chg":10.5,"base27":216.291},{"unit":"Я-3","note":"","d1":11.245,"h1":8.129,"t1":19.374,"d2":11.697,"h2":8.237,"t2":19.934,"d3":12.285,"h3":11.245,"t3":23.529,"d4":12.11,"h4":11.179,"t4":23.289,"d5":12.14,"h5":14.379,"t5":26.519,"d6":11.262,"h6":14.608,"t6":25.87,"d7":11.761,"h7":15.95,"t7":27.711,"d8":11.515,"h8":14.874,"t8":26.388,"d9":10.179,"h9":13.044,"t9":23.224,"d10":10.78,"h10":11.832,"t10":22.612,"d11":11.911,"h11":8.626,"t11":20.537,"d12":14.019,"h12":7.993,"t12":22.011,"d27":140.902,"h27":140.095,"y27":280.997,"y26":275.16,"y25":249.534,"chg":2.1,"base27":262.954},{"unit":"Я-4","note":"","d1":8.806,"h1":7.028,"t1":15.834,"d2":8.432,"h2":6.493,"t2":14.925,"d3":9.045,"h3":8.138,"t3":17.183,"d4":8.217,"h4":8.319,"t4":16.536,"d5":8.489,"h5":9.743,"t5":18.233,"d6":8.544,"h6":9.906,"t6":18.45,"d7":9.387,"h7":11.057,"t7":20.444,"d8":8.615,"h8":9.948,"t8":18.563,"d9":7.724,"h9":8.874,"t9":16.598,"d10":8.619,"h10":8.124,"t10":16.744,"d11":9.654,"h11":6.518,"t11":16.172,"d12":11.688,"h12":5.912,"t12":17.6,"d27":107.222,"h27":100.059,"y27":207.281,"y26":208.061,"y25":209.637,"chg":-0.4,"base27":194.038},{"unit":"Я-6","note":"","d1":23.766,"h1":8.484,"t1":32.25,"d2":20.448,"h2":8.098,"t2":28.546,"d3":21.843,"h3":10.574,"t3":32.416,"d4":19.007,"h4":9.128,"t4":28.135,"d5":20.95,"h5":10.282,"t5":31.232,"d6":20.81,"h6":10.073,"t6":30.884,"d7":22.039,"h7":10.85,"t7":32.889,"d8":20.548,"h8":10.987,"t8":31.535,"d9":18.574,"h9":12.053,"t9":30.627,"d10":20.147,"h10":10.716,"t10":30.864,"d11":21.763,"h11":7.87,"t11":29.633,"d12":28.046,"h12":7.001,"t12":35.047,"d27":257.942,"h27":116.116,"y27":374.058,"y26":371.341,"y25":348.437,"chg":0.7,"base27":350.501},{"unit":"Я-7","note":"","d1":10.496,"h1":5.308,"t1":15.804,"d2":10.034,"h2":4.85,"t2":14.884,"d3":11.306,"h3":6.495,"t3":17.8,"d4":10.42,"h4":6.729,"t4":17.149,"d5":10.73,"h5":7.648,"t5":18.377,"d6":10.238,"h6":8.448,"t6":18.686,"d7":10.575,"h7":8.991,"t7":19.566,"d8":10.667,"h8":8.899,"t8":19.566,"d9":9.646,"h9":7.337,"t9":16.983,"d10":10.205,"h10":6.938,"t10":17.143,"d11":10.963,"h11":5.304,"t11":16.267,"d12":13.882,"h12":4.867,"t12":18.749,"d27":129.161,"h27":81.814,"y27":210.975,"y26":221.506,"y25":171.555,"chg":-4.8,"base27":197.505},{"unit":"Я-10","note":"202 мкр · доставка с 06.10, зал с 17.11.2026","d1":12.29,"h1":5.193,"t1":17.483,"d2":11.374,"h2":4.923,"t2":16.297,"d3":12.211,"h3":6.494,"t3":18.705,"d4":11.155,"h4":6.368,"t4":17.523,"d5":11.63,"h5":7.506,"t5":19.136,"d6":11.341,"h6":8.056,"t6":19.397,"d7":12.131,"h7":8.896,"t7":21.027,"d8":11.489,"h8":8.563,"t8":20.052,"d9":10.367,"h9":7.147,"t9":17.514,"d10":10.675,"h10":6.585,"t10":17.261,"d11":11.132,"h11":4.883,"t11":16.015,"d12":13.865,"h12":4.851,"t12":18.716,"d27":139.662,"h27":79.465,"y27":219.127,"y26":40.861,"y25":0.0,"chg":null,"base27":205.191},{"unit":"Я-11","note":"Дзержинского 52/1 · 540 м² · доставка зоны Я-5 с декабря 2026, зал — около 20 декабря","d1":18.42,"h1":6.358,"t1":24.778,"d2":16.046,"h2":7.025,"t2":23.071,"d3":17.57,"h3":9.915,"t3":27.485,"d4":15.78,"h4":9.562,"t4":25.343,"d5":16.63,"h5":11.393,"t5":28.023,"d6":15.837,"h6":11.749,"t6":27.586,"d7":17.682,"h7":12.906,"t7":30.588,"d8":16.468,"h8":12.299,"t8":28.767,"d9":14.889,"h9":11.115,"t9":26.003,"d10":17.609,"h10":10.112,"t10":27.721,"d11":17.459,"h11":7.687,"t11":25.146,"d12":22.1,"h12":8.105,"t12":30.205,"d27":206.49,"h27":118.226,"y27":324.716,"y26":17.963,"y25":0.0,"chg":null,"base27":304.02},{"unit":"Академия","note":"«Академия пиццы» в Я-11: 450 тыс. ₽ в месяц, разгон январь–февраль","d1":0.0,"h1":0.225,"t1":0.225,"d2":0.0,"h2":0.338,"t2":0.338,"d3":0.0,"h3":0.45,"t3":0.45,"d4":0.0,"h4":0.45,"t4":0.45,"d5":0.0,"h5":0.45,"t5":0.45,"d6":0.0,"h6":0.45,"t6":0.45,"d7":0.0,"h7":0.45,"t7":0.45,"d8":0.0,"h8":0.45,"t8":0.45,"d9":0.0,"h9":0.45,"t9":0.45,"d10":0.0,"h10":0.45,"t10":0.45,"d11":0.0,"h11":0.45,"t11":0.45,"d12":0.0,"h12":0.45,"t12":0.45,"d27":0.0,"h27":5.063,"y27":5.063,"y26":0,"y25":0.0,"chg":null,"base27":5.063},{"unit":"Сеть","note":"","d1":109.103,"h1":47.946,"t1":157.049,"d2":100.976,"h2":46.984,"t2":147.96,"d3":108.406,"h3":62.487,"t3":170.893,"d4":99.025,"h4":60.358,"t4":159.382,"d5":103.241,"h5":71.839,"t5":175.08,"d6":100.671,"h6":74.31,"t6":174.981,"d7":107.683,"h7":81.586,"t7":189.269,"d8":101.985,"h8":77.809,"t8":179.794,"d9":92.03,"h9":69.932,"t9":161.962,"d10":100.681,"h10":63.711,"t10":164.392,"d11":107.46,"h11":48.17,"t11":155.63,"d12":133.915,"h12":46.131,"t12":180.046,"d27":1265.177,"h27":751.263,"y27":2016.44,"y26":1763.75,"y25":1622.305,"chg":14.3,"base27":1888.482}],"mkt_weeks":[{"n":1,"from":"2027-01-01","to":"2027-01-03","days":3,"del":9.215,"hall":4.818,"tot":14.033,"tot26":19.792,"base":13.603},{"n":2,"from":"2027-01-04","to":"2027-01-10","days":7,"del":28.819,"hall":12.479,"tot":41.298,"tot26":37.126,"base":40.035},{"n":3,"from":"2027-01-11","to":"2027-01-17","days":7,"del":23.301,"hall":9.757,"tot":33.058,"tot26":31.216,"base":32.047},{"n":4,"from":"2027-01-18","to":"2027-01-24","days":7,"del":23.811,"hall":10.352,"tot":34.163,"tot26":30.392,"base":33.118},{"n":5,"from":"2027-01-25","to":"2027-01-31","days":7,"del":23.957,"hall":10.54,"tot":34.497,"tot26":29.406,"base":33.442},{"n":6,"from":"2027-02-01","to":"2027-02-07","days":7,"del":24.206,"hall":11.281,"tot":35.487,"tot26":31.116,"base":34.266},{"n":7,"from":"2027-02-08","to":"2027-02-14","days":7,"del":25.285,"hall":12.023,"tot":37.308,"tot26":33.335,"base":36.025},{"n":8,"from":"2027-02-15","to":"2027-02-21","days":7,"del":24.204,"hall":11.044,"tot":35.248,"tot26":33.825,"base":34.035},{"n":9,"from":"2027-02-22","to":"2027-02-28","days":7,"del":27.281,"hall":12.637,"tot":39.918,"tot26":35.589,"base":38.545},{"n":10,"from":"2027-03-01","to":"2027-03-07","days":7,"del":24.786,"hall":14.354,"tot":39.14,"tot26":38.693,"base":37.228},{"n":11,"from":"2027-03-08","to":"2027-03-14","days":7,"del":26.539,"hall":15.103,"tot":41.642,"tot26":32.068,"base":39.608},{"n":12,"from":"2027-03-15","to":"2027-03-21","days":7,"del":23.434,"hall":13.222,"tot":36.655,"tot26":31.795,"base":34.865},{"n":13,"from":"2027-03-22","to":"2027-03-28","days":7,"del":23.855,"hall":13.911,"tot":37.766,"tot26":33.28,"base":35.921},{"n":14,"from":"2027-03-29","to":"2027-04-04","days":7,"del":23.226,"hall":13.956,"tot":37.182,"tot26":35.925,"base":35.116},{"n":15,"from":"2027-04-05","to":"2027-04-11","days":7,"del":22.953,"hall":13.877,"tot":36.83,"tot26":30.704,"base":34.603},{"n":16,"from":"2027-04-12","to":"2027-04-18","days":7,"del":22.8,"hall":13.437,"tot":36.237,"tot26":31.1,"base":34.046},{"n":17,"from":"2027-04-19","to":"2027-04-25","days":7,"del":23.37,"hall":14.391,"tot":37.761,"tot26":31.731,"base":35.478},{"n":18,"from":"2027-04-26","to":"2027-05-02","days":7,"del":23.131,"hall":14.897,"tot":38.028,"tot26":33.653,"base":35.687},{"n":19,"from":"2027-05-03","to":"2027-05-09","days":7,"del":23.391,"hall":17.01,"tot":40.401,"tot26":31.486,"base":37.806},{"n":20,"from":"2027-05-10","to":"2027-05-16","days":7,"del":22.945,"hall":15.372,"tot":38.317,"tot26":31.587,"base":35.855},{"n":21,"from":"2027-05-17","to":"2027-05-23","days":7,"del":23.362,"hall":16.155,"tot":39.517,"tot26":33.495,"base":36.978},{"n":22,"from":"2027-05-24","to":"2027-05-30","days":7,"del":23.592,"hall":16.603,"tot":40.196,"tot26":37.583,"base":37.613},{"n":23,"from":"2027-05-31","to":"2027-06-06","days":7,"del":23.124,"hall":16.944,"tot":40.068,"tot26":36.126,"base":36.917},{"n":24,"from":"2027-06-07","to":"2027-06-13","days":7,"del":23.42,"hall":17.155,"tot":40.575,"tot26":33.532,"base":37.286},{"n":25,"from":"2027-06-14","to":"2027-06-20","days":7,"del":23.322,"hall":16.839,"tot":40.161,"tot26":33.935,"base":36.906},{"n":26,"from":"2027-06-21","to":"2027-06-27","days":7,"del":23.87,"hall":17.979,"tot":41.849,"tot26":34.068,"base":38.458},{"n":27,"from":"2027-06-28","to":"2027-07-04","days":7,"del":24.17,"hall":18.36,"tot":42.531,"tot26":40.976,"base":38.853},{"n":28,"from":"2027-07-05","to":"2027-07-11","days":7,"del":24.158,"hall":18.264,"tot":42.423,"tot26":37.734,"base":38.585},{"n":29,"from":"2027-07-12","to":"2027-07-18","days":7,"del":23.989,"hall":17.657,"tot":41.646,"tot26":32.713,"base":37.878},{"n":30,"from":"2027-07-19","to":"2027-07-25","days":7,"del":24.58,"hall":18.882,"tot":43.462,"tot26":33.255,"base":39.53},{"n":31,"from":"2027-07-26","to":"2027-08-01","days":7,"del":24.405,"hall":18.822,"tot":43.227,"tot26":32.76,"base":39.403},{"n":32,"from":"2027-08-02","to":"2027-08-08","days":7,"del":22.909,"hall":17.522,"tot":40.431,"tot26":33.012,"base":37.358},{"n":33,"from":"2027-08-09","to":"2027-08-15","days":7,"del":22.701,"hall":16.808,"tot":39.509,"tot26":33.657,"base":36.507},{"n":34,"from":"2027-08-16","to":"2027-08-22","days":7,"del":22.979,"hall":17.312,"tot":40.291,"tot26":34.287,"base":37.229},{"n":35,"from":"2027-08-23","to":"2027-08-29","days":7,"del":23.308,"hall":18.034,"tot":41.342,"tot26":35.696,"base":38.201},{"n":36,"from":"2027-08-30","to":"2027-09-05","days":7,"del":23.062,"hall":19.35,"tot":42.412,"tot26":36.1,"base":39.53},{"n":37,"from":"2027-09-06","to":"2027-09-12","days":7,"del":20.898,"hall":15.566,"tot":36.464,"tot26":31.339,"base":34.105},{"n":38,"from":"2027-09-13","to":"2027-09-19","days":7,"del":20.793,"hall":15.184,"tot":35.977,"tot26":32.718,"base":33.649},{"n":39,"from":"2027-09-20","to":"2027-09-26","days":7,"del":21.378,"hall":16.401,"tot":37.779,"tot26":31.931,"base":35.335},{"n":40,"from":"2027-09-27","to":"2027-10-03","days":7,"del":22.41,"hall":15.7,"tot":38.11,"tot26":32.753,"base":35.653},{"n":41,"from":"2027-10-04","to":"2027-10-10","days":7,"del":22.584,"hall":14.194,"tot":36.778,"tot26":28.002,"base":34.419},{"n":42,"from":"2027-10-11","to":"2027-10-17","days":7,"del":22.387,"hall":13.614,"tot":36.001,"tot26":33.33,"base":33.692},{"n":43,"from":"2027-10-18","to":"2027-10-24","days":7,"del":22.876,"hall":14.452,"tot":37.328,"tot26":33.23,"base":34.934},{"n":44,"from":"2027-10-25","to":"2027-10-31","days":7,"del":23.016,"hall":14.705,"tot":37.721,"tot26":33.483,"base":35.301},{"n":45,"from":"2027-11-01","to":"2027-11-07","days":7,"del":25.065,"hall":11.596,"tot":36.661,"tot26":31.767,"base":34.169},{"n":46,"from":"2027-11-08","to":"2027-11-14","days":7,"del":24.457,"hall":10.84,"tot":35.298,"tot26":32.079,"base":32.899},{"n":47,"from":"2027-11-15","to":"2027-11-21","days":7,"del":24.651,"hall":11.002,"tot":35.653,"tot26":34.656,"base":33.229},{"n":48,"from":"2027-11-22","to":"2027-11-28","days":7,"del":25.085,"hall":11.567,"tot":36.651,"tot26":33.063,"base":34.161},{"n":49,"from":"2027-11-29","to":"2027-12-05","days":7,"del":28.388,"hall":10.329,"tot":38.717,"tot26":34.588,"base":36.081},{"n":50,"from":"2027-12-06","to":"2027-12-12","days":7,"del":28.898,"hall":9.46,"tot":38.358,"tot26":null,"base":35.745},{"n":51,"from":"2027-12-13","to":"2027-12-19","days":7,"del":28.757,"hall":9.237,"tot":37.994,"tot26":null,"base":35.405},{"n":52,"from":"2027-12-20","to":"2027-12-26","days":7,"del":30.41,"hall":10.776,"tot":41.186,"tot26":null,"base":38.381},{"n":53,"from":"2027-12-27","to":"2027-12-31","days":5,"del":25.665,"hall":9.495,"tot":35.159,"tot26":null,"base":32.765}],"months":[{"m":1,"mon":"Янв","del27":105.761,"hall27":46.484,"tot27":152.245,"del26":102.339,"hall26":40.77,"tot26":143.108,"tot25":113.407,"tot24":80.969,"chg":6.4,"fact26":"факт"},{"m":2,"mon":"Фев","del27":97.494,"hall27":45.376,"tot27":142.87,"del26":94.342,"hall26":38.913,"tot26":133.255,"tot25":111.381,"tot24":83.706,"chg":7.2,"fact26":"факт"},{"m":3,"mon":"Мар","del27":103.097,"hall27":59.449,"tot27":162.546,"del26":99.765,"hall26":50.372,"tot26":150.138,"tot25":138.755,"tot24":102.835,"chg":8.3,"fact26":"факт"},{"m":4,"mon":"Апр","del27":93.02,"hall27":56.725,"tot27":149.745,"del26":90.016,"hall26":47.98,"tot26":137.996,"tot25":132.822,"tot24":94.748,"chg":8.5,"fact26":"факт"},{"m":5,"mon":"Май","del27":96.59,"hall27":67.24,"tot27":163.83,"del26":93.468,"hall26":56.934,"tot26":150.402,"tot25":146.407,"tot24":111.469,"chg":8.9,"fact26":"факт"},{"m":6,"mon":"Июн","del27":92.492,"hall27":68.309,"tot27":160.801,"del26":89.503,"hall26":57.661,"tot26":147.163,"tot25":144.915,"tot24":117.381,"chg":9.3,"fact26":"факт"},{"m":7,"mon":"Июл","del27":97.919,"hall27":74.229,"tot27":172.148,"del26":94.756,"hall26":62.683,"tot26":157.439,"tot25":137.874,"tot24":118.16,"chg":9.3,"fact26":"факт"},{"m":8,"mon":"Авг","del27":94.216,"hall27":71.915,"tot27":166.131,"del26":91.171,"hall26":60.692,"tot26":151.863,"tot25":145.792,"tot24":117.264,"chg":9.4,"fact26":"факт"},{"m":9,"mon":"Сен","del27":86.059,"hall27":65.424,"tot27":151.483,"del26":83.277,"hall26":55.518,"tot26":138.795,"tot25":127.964,"tot24":116.117,"chg":9.1,"fact26":"факт"},{"m":10,"mon":"Окт","del27":94.206,"hall27":59.642,"tot27":153.848,"del26":93.972,"hall26":50.54,"tot26":144.512,"tot25":134.051,"tot24":113.062,"chg":6.5,"fact26":"факт"},{"m":11,"mon":"Ноя","del27":100.136,"hall27":44.917,"tot27":145.053,"del26":99.887,"hall26":40.387,"tot26":140.274,"tot25":129.631,"tot24":110.238,"chg":3.4,"fact26":"факт"},{"m":12,"mon":"Дек","del27":124.77,"hall27":43.012,"tot27":167.782,"del26":124.46,"hall26":44.344,"tot26":168.804,"tot25":159.308,"tot24":128.532,"chg":-0.6,"fact26":"факт 1–7 + прогноз"}],"params":[{"key":"tot27","label":"План выручки 2027 без маркетинга","value":1888.482,"unit":"млн ₽","why":""},{"key":"tot26","label":"Выручка 2026 (факт + прогноз декабря)","value":1763.75,"unit":"млн ₽","why":""},{"key":"chg27","label":"Рост 2027 к 2026","value":7.1,"unit":"%","why":""},{"key":"del27","label":"Доставка 2027","value":1185.76,"unit":"млн ₽","why":""},{"key":"hall27","label":"Ресторан 2027","value":702.722,"unit":"млн ₽","why":""},{"key":"delchg","label":"Рост доставки","value":2.5,"unit":"%","why":""},{"key":"hallchg","label":"Рост ресторана","value":15.8,"unit":"%","why":""},{"key":"delshare","label":"Доля доставки 2027","value":62.8,"unit":"%","why":""},{"key":"lo","label":"Нижняя граница (−5%)","value":1794.057,"unit":"млн ₽","why":""},{"key":"hi","label":"Верхняя граница (+5%)","value":1982.906,"unit":"млн ₽","why":""},{"key":"chk_del27","label":"Средний чек доставки 2027","value":1565,"unit":"₽","why":""},{"key":"chk_hall27","label":"Средний чек ресторана 2027","value":932,"unit":"₽","why":""},{"key":"price","label":"Эффект цен за год","value":42.991,"unit":"млн ₽","why":""},{"key":"nomkt_noprice","label":"Без маркетинга и без новых цен","value":1845.491,"unit":"млн ₽","why":""},{"key":"corr","label":"Поправка ноября–декабря","value":-14.76,"unit":"млн ₽","why":""},{"key":"ord27","label":"Заказов сети 2027","value":1510,"unit":"тыс.","why":""},{"key":"ord26","label":"Заказов сети 2026","value":1420,"unit":"тыс.","why":""},{"key":"lfl_del27","label":"LFL заказов доставки 2027","value":-2.7,"unit":"%","why":""},{"key":"lfl_hall27","label":"LFL заказов ресторана 2027","value":-14.8,"unit":"%","why":""},{"key":"lfl_all27","label":"LFL всех заказов 2027","value":-8.7,"unit":"%","why":""},{"key":"yoy_all27","label":"Рост всех заказов сети 2027","value":6.3,"unit":"%","why":""},{"key":"lfl_del26","label":"","value":3.3,"unit":"%","why":""},{"key":"lfl_del25","label":"","value":7.1,"unit":"%","why":""},{"key":"lfl_hall26","label":"","value":-13.6,"unit":"%","why":""},{"key":"lfl_hall25","label":"","value":-9.7,"unit":"%","why":""},{"key":"lfl_all26","label":"","value":-5.4,"unit":"%","why":""},{"key":"lfl_all25","label":"","value":-1.8,"unit":"%","why":""},{"key":"yoy_all26","label":"","value":-2.2,"unit":"%","why":""},{"key":"yoy_all25","label":"","value":19.2,"unit":"%","why":""},{"key":"p_del","label":"Цены, доставка","value":3.2,"unit":"%","why":"Корректировка цен: выручка доставки +3,2% при том же числе заказов"},{"key":"p_hall","label":"Цены, ресторан","value":0.9,"unit":"%","why":"Выручка зала и самовывоза +0,9% при том же числе заказов; «Академия пиццы» без изменений"},{"key":"o_del","label":"Заказы доставки сети без маркетинга","value":-2.9,"unit":"%","why":"Темп 6 октября – 24 ноября 2026 года к 2025 году без ночной доставки и без прибавки Я-10; локальных акций нет весь год"},{"key":"o_hall","label":"Заказы старых залов","value":-10.0,"unit":"%","why":"Свой тренд каждой точки: июль–октябрь 2026 к 2025 году, по точке и по сети пополам, в среднем около −10%"},{"key":"r10d","label":"Я-10, доставка в день (02.11–08.12)","value":371,"unit":"тыс. ₽","why":"Факт с запуска 06.10: с 12 октября 320–410 тыс. в день. Доля Я-10 в доставке сети стабильна — 11,0%, в прошлой версии было 11,6%; разница осталась у соседних точек, итог сети не меняется"},{"key":"ya10hall_jul","label":"Я-10, зал в июле","value":8.09,"unit":"млн ₽","why":"Факт зала с 17.11: первая неделя 190 тыс. ₽ в день, 1–8 декабря 149 тыс. От декабрьского уровня × сезонность центральных залов (июль в 1,6 раза выше декабря). Было 10,4 млн; за год зал Я-10 74,3 млн вместо 95,3"},{"key":"ya11hall","label":"Я-11, зал за 2027","value":110.479,"unit":"млн ₽","why":"Уровень зала Я-6 (465 м², детская комната), сезонность залов сети, разгон в январе–феврале. Зал открывается около 20 декабря 2026 вместо 15-го — разгон сдвинут на 5 дней"},{"key":"ya11del","label":"Я-11, доставка за 2027","value":193.542,"unit":"млн ₽","why":"Вся зона Я-5 с января минус часть, переданная Я-2"},{"key":"transfer","label":"Зона Я-11 → Я-2","value":3.5,"unit":"млн ₽ в мес","why":"Середина 3–5 млн; с ней Я-2 выходит примерно на 18 млн в месяц"},{"key":"academy","label":"«Академия пиццы»","value":5.063,"unit":"млн ₽","why":"В России 14 академий: в среднем ≈300 тыс. ₽ в месяц, медиана 220 тыс.; у сетей нашего размера (85–250 млн ₽ в месяц) 275–300 тыс.; Магадан (северный город, большой зал) и Омск — 450–470 тыс. Заложено 450 тыс. в месяц: январь 50%, февраль 75%. Было 1,75 млн в месяц"},{"key":"novdec","label":"Ноябрь–декабрь 2026 по факту","value":-14.76,"unit":"млн ₽","why":"Раньше конец 2026 года был оценкой (декабрь 183,5 млн). Теперь ноябрь — факт 140,3, декабрь — 168,8 (факт 1–7 + прогноз, зал Я-11 с ≈20.12), и от этой базы ниже ноябрь–декабрь 2027"},{"key":"sens_o","label":"Заказы доставки ±1 п.п.","value":11.858,"unit":"млн ₽","why":"Насколько сдвинется год"},{"key":"sens_el","label":"Гости ответят на цены оттоком","value":21.221,"unit":"млн ₽","why":"Если заказы упадут как в расчёте маркетинга (эластичность −0,45 доставка, −0,65 ресторан)"},{"key":"sens_11","label":"Зал Я-11 ±25%","value":27.62,"unit":"млн ₽","why":"Насколько сдвинется год"}],"weeks":[{"n":1,"from":"2027-01-01","to":"2027-01-03","days":3,"del":8.932,"hall":4.671,"tot":13.603,"tot26":19.792},{"n":2,"from":"2027-01-04","to":"2027-01-10","days":7,"del":27.936,"hall":12.099,"tot":40.035,"tot26":37.126},{"n":3,"from":"2027-01-11","to":"2027-01-17","days":7,"del":22.587,"hall":9.46,"tot":32.047,"tot26":31.216},{"n":4,"from":"2027-01-18","to":"2027-01-24","days":7,"del":23.082,"hall":10.036,"tot":33.118,"tot26":30.392},{"n":5,"from":"2027-01-25","to":"2027-01-31","days":7,"del":23.223,"hall":10.219,"tot":33.442,"tot26":29.406},{"n":6,"from":"2027-02-01","to":"2027-02-07","days":7,"del":23.371,"hall":10.894,"tot":34.266,"tot26":31.116},{"n":7,"from":"2027-02-08","to":"2027-02-14","days":7,"del":24.414,"hall":11.611,"tot":36.025,"tot26":33.335},{"n":8,"from":"2027-02-15","to":"2027-02-21","days":7,"del":23.369,"hall":10.666,"tot":34.035,"tot26":33.825},{"n":9,"from":"2027-02-22","to":"2027-02-28","days":7,"del":26.34,"hall":12.204,"tot":38.545,"tot26":35.589},{"n":10,"from":"2027-03-01","to":"2027-03-07","days":7,"del":23.572,"hall":13.656,"tot":37.228,"tot26":38.693},{"n":11,"from":"2027-03-08","to":"2027-03-14","days":7,"del":25.239,"hall":14.368,"tot":39.608,"tot26":32.068},{"n":12,"from":"2027-03-15","to":"2027-03-21","days":7,"del":22.286,"hall":12.579,"tot":34.865,"tot26":31.795},{"n":13,"from":"2027-03-22","to":"2027-03-28","days":7,"del":22.687,"hall":13.235,"tot":35.921,"tot26":33.28},{"n":14,"from":"2027-03-29","to":"2027-04-04","days":7,"del":21.932,"hall":13.184,"tot":35.116,"tot26":35.925},{"n":15,"from":"2027-04-05","to":"2027-04-11","days":7,"del":21.561,"hall":13.042,"tot":34.603,"tot26":30.704},{"n":16,"from":"2027-04-12","to":"2027-04-18","days":7,"del":21.417,"hall":12.628,"tot":34.046,"tot26":31.1},{"n":17,"from":"2027-04-19","to":"2027-04-25","days":7,"del":21.952,"hall":13.525,"tot":35.478,"tot26":31.731},{"n":18,"from":"2027-04-26","to":"2027-05-02","days":7,"del":21.703,"hall":13.984,"tot":35.687,"tot26":33.653},{"n":19,"from":"2027-05-03","to":"2027-05-09","days":7,"del":21.884,"hall":15.921,"tot":37.806,"tot26":31.486},{"n":20,"from":"2027-05-10","to":"2027-05-16","days":7,"del":21.467,"hall":14.388,"tot":35.855,"tot26":31.587},{"n":21,"from":"2027-05-17","to":"2027-05-23","days":7,"del":21.857,"hall":15.121,"tot":36.978,"tot26":33.495},{"n":22,"from":"2027-05-24","to":"2027-05-30","days":7,"del":22.072,"hall":15.541,"tot":37.613,"tot26":37.583},{"n":23,"from":"2027-05-31","to":"2027-06-06","days":7,"del":21.301,"hall":15.616,"tot":36.917,"tot26":36.126},{"n":24,"from":"2027-06-07","to":"2027-06-13","days":7,"del":21.517,"hall":15.769,"tot":37.286,"tot26":33.532},{"n":25,"from":"2027-06-14","to":"2027-06-20","days":7,"del":21.427,"hall":15.479,"tot":36.906,"tot26":33.935},{"n":26,"from":"2027-06-21","to":"2027-06-27","days":7,"del":21.931,"hall":16.527,"tot":38.458,"tot26":34.068},{"n":27,"from":"2027-06-28","to":"2027-07-04","days":7,"del":22.075,"hall":16.778,"tot":38.853,"tot26":40.976},{"n":28,"from":"2027-07-05","to":"2027-07-11","days":7,"del":21.968,"hall":16.617,"tot":38.585,"tot26":37.734},{"n":29,"from":"2027-07-12","to":"2027-07-18","days":7,"del":21.814,"hall":16.064,"tot":37.878,"tot26":32.713},{"n":30,"from":"2027-07-19","to":"2027-07-25","days":7,"del":22.351,"hall":17.179,"tot":39.53,"tot26":33.255},{"n":31,"from":"2027-07-26","to":"2027-08-01","days":7,"del":22.241,"hall":17.162,"tot":39.403,"tot26":32.76},{"n":32,"from":"2027-08-02","to":"2027-08-08","days":7,"del":21.164,"hall":16.195,"tot":37.358,"tot26":33.012},{"n":33,"from":"2027-08-09","to":"2027-08-15","days":7,"del":20.971,"hall":15.535,"tot":36.507,"tot26":33.657},{"n":34,"from":"2027-08-16","to":"2027-08-22","days":7,"del":21.229,"hall":16.001,"tot":37.229,"tot26":34.287},{"n":35,"from":"2027-08-23","to":"2027-08-29","days":7,"del":21.532,"hall":16.668,"tot":38.201,"tot26":35.696},{"n":36,"from":"2027-08-30","to":"2027-09-05","days":7,"del":21.49,"hall":18.04,"tot":39.53,"tot26":36.1},{"n":37,"from":"2027-09-06","to":"2027-09-12","days":7,"del":19.542,"hall":14.563,"tot":34.105,"tot26":31.339},{"n":38,"from":"2027-09-13","to":"2027-09-19","days":7,"del":19.443,"hall":14.206,"tot":33.649,"tot26":32.718},{"n":39,"from":"2027-09-20","to":"2027-09-26","days":7,"del":19.991,"hall":15.344,"tot":35.335,"tot26":31.931},{"n":40,"from":"2027-09-27","to":"2027-10-03","days":7,"del":20.961,"hall":14.692,"tot":35.653,"tot26":32.753},{"n":41,"from":"2027-10-04","to":"2027-10-10","days":7,"del":21.132,"hall":13.287,"tot":34.419,"tot26":28.002},{"n":42,"from":"2027-10-11","to":"2027-10-17","days":7,"del":20.947,"hall":12.745,"tot":33.692,"tot26":33.33},{"n":43,"from":"2027-10-18","to":"2027-10-24","days":7,"del":21.405,"hall":13.529,"tot":34.934,"tot26":33.23},{"n":44,"from":"2027-10-25","to":"2027-10-31","days":7,"del":21.536,"hall":13.766,"tot":35.301,"tot26":33.483},{"n":45,"from":"2027-11-01","to":"2027-11-07","days":7,"del":23.357,"hall":10.813,"tot":34.169,"tot26":31.767},{"n":46,"from":"2027-11-08","to":"2027-11-14","days":7,"del":22.79,"hall":10.108,"tot":32.899,"tot26":32.079},{"n":47,"from":"2027-11-15","to":"2027-11-21","days":7,"del":22.971,"hall":10.259,"tot":33.229,"tot26":34.656},{"n":48,"from":"2027-11-22","to":"2027-11-28","days":7,"del":23.375,"hall":10.786,"tot":34.161,"tot26":33.063},{"n":49,"from":"2027-11-29","to":"2027-12-05","days":7,"del":26.45,"hall":9.631,"tot":36.081,"tot26":34.588},{"n":50,"from":"2027-12-06","to":"2027-12-12","days":7,"del":26.925,"hall":8.82,"tot":35.745,"tot26":null},{"n":51,"from":"2027-12-13","to":"2027-12-19","days":7,"del":26.793,"hall":8.612,"tot":35.405,"tot26":null},{"n":52,"from":"2027-12-20","to":"2027-12-26","days":7,"del":28.333,"hall":10.047,"tot":38.381,"tot26":null},{"n":53,"from":"2027-12-27","to":"2027-12-31","days":5,"del":23.912,"hall":8.852,"tot":32.765,"tot26":null}],"units":[{"unit":"Я-1","note":"","d1":9.102,"h1":3.263,"t1":12.366,"d2":8.479,"h2":3.101,"t2":11.58,"d3":8.797,"h3":4.119,"t3":12.916,"d4":7.424,"h4":3.573,"t4":10.997,"d5":8.153,"h5":4.28,"t5":12.433,"d6":8.318,"h6":4.963,"t6":13.28,"d7":9.199,"h7":5.415,"t7":14.614,"d8":8.547,"h8":5.289,"t8":13.836,"d9":8.138,"h9":4.357,"t9":12.496,"d10":8.392,"h10":3.856,"t10":12.248,"d11":9.101,"h11":2.958,"t11":12.06,"d12":10.932,"h12":3.16,"t12":14.092,"d27":104.582,"h27":48.336,"y27":152.917,"y26":168.507,"y25":184.994,"chg":-9.3},{"unit":"Я-2","note":"+ часть зоны Я-11, ≈3,5 млн в мес","d1":14.239,"h1":3.737,"t1":17.976,"d2":13.675,"h2":3.677,"t2":17.352,"d3":14.168,"h3":4.609,"t3":18.777,"d4":13.557,"h4":4.527,"t4":18.084,"d5":13.058,"h5":5.486,"t5":18.544,"d6":12.482,"h6":5.161,"t6":17.643,"d7":12.724,"h7":5.939,"t7":18.663,"d8":12.408,"h8":5.602,"t8":18.01,"d9":11.173,"h9":4.912,"t9":16.085,"d10":12.796,"h10":4.521,"t10":17.318,"d11":13.801,"h11":3.408,"t11":17.209,"d12":17.313,"h12":3.318,"t12":20.631,"d27":161.395,"h27":54.897,"y27":216.291,"y26":208.919,"y25":224.806,"chg":3.5},{"unit":"Я-3","note":"","d1":10.901,"h1":7.88,"t1":18.78,"d2":11.294,"h2":7.953,"t2":19.247,"d3":11.683,"h3":10.694,"t3":22.377,"d4":11.376,"h4":10.501,"t4":21.877,"d5":11.358,"h5":13.453,"t5":24.81,"d6":10.347,"h6":13.422,"t6":23.768,"d7":10.694,"h7":14.504,"t7":25.198,"d8":10.637,"h8":13.741,"t8":24.378,"d9":9.519,"h9":12.198,"t9":21.717,"d10":10.087,"h10":11.071,"t10":21.158,"d11":11.1,"h11":8.038,"t11":19.138,"d12":13.061,"h12":7.447,"t12":20.508,"d27":132.055,"h27":130.899,"y27":262.954,"y26":275.16,"y25":249.534,"chg":-4.4},{"unit":"Я-4","note":"","d1":8.537,"h1":6.813,"t1":15.349,"d2":8.141,"h2":6.27,"t2":14.41,"d3":8.602,"h3":7.74,"t3":16.342,"d4":7.719,"h4":7.814,"t4":15.533,"d5":7.943,"h5":9.115,"t5":17.058,"d6":7.85,"h6":9.101,"t6":16.951,"d7":8.536,"h7":10.054,"t7":18.59,"d8":7.959,"h8":9.19,"t8":17.149,"d9":7.223,"h9":8.298,"t9":15.521,"d10":8.065,"h10":7.602,"t10":15.667,"d11":8.996,"h11":6.074,"t11":15.07,"d12":10.89,"h12":5.508,"t12":16.398,"d27":100.46,"h27":93.578,"y27":194.038,"y26":208.061,"y25":209.637,"chg":-6.7},{"unit":"Я-6","note":"","d1":23.038,"h1":8.224,"t1":31.262,"d2":19.743,"h2":7.819,"t2":27.562,"d3":20.773,"h3":10.056,"t3":30.829,"d4":17.855,"h4":8.574,"t4":26.429,"d5":19.6,"h5":9.62,"t5":29.22,"d6":19.12,"h6":9.255,"t6":28.375,"d7":20.04,"h7":9.866,"t7":29.906,"d8":18.983,"h8":10.15,"t8":29.133,"d9":17.369,"h9":11.271,"t9":28.64,"d10":18.852,"h10":10.027,"t10":28.879,"d11":20.279,"h11":7.334,"t11":27.613,"d12":26.131,"h12":6.523,"t12":32.654,"d27":241.783,"h27":108.718,"y27":350.501,"y26":371.341,"y25":348.437,"chg":-5.6},{"unit":"Я-7","note":"","d1":10.175,"h1":5.145,"t1":15.32,"d2":9.688,"h2":4.683,"t2":14.371,"d3":10.752,"h3":6.176,"t3":16.929,"d4":9.788,"h4":6.321,"t4":16.109,"d5":10.039,"h5":7.155,"t5":17.194,"d6":9.406,"h6":7.762,"t6":17.168,"d7":9.616,"h7":8.176,"t7":17.792,"d8":9.854,"h8":8.221,"t8":18.076,"d9":9.02,"h9":6.861,"t9":15.881,"d10":9.549,"h10":6.492,"t10":16.041,"d11":10.215,"h11":4.942,"t11":15.158,"d12":12.934,"h12":4.535,"t12":17.468,"d27":121.036,"h27":76.469,"y27":197.505,"y26":221.506,"y25":171.555,"chg":-10.8},{"unit":"Я-10","note":"202 мкр · доставка с 06.10, зал с 17.11.2026","d1":11.914,"h1":5.034,"t1":16.947,"d2":10.982,"h2":4.753,"t2":15.736,"d3":11.613,"h3":6.176,"t3":17.789,"d4":10.479,"h4":5.982,"t4":16.46,"d5":10.881,"h5":7.022,"t5":17.904,"d6":10.42,"h6":7.401,"t6":17.821,"d7":11.031,"h7":8.09,"t7":19.12,"d8":10.614,"h8":7.911,"t8":18.525,"d9":9.694,"h9":6.683,"t9":16.377,"d10":9.989,"h10":6.162,"t10":16.15,"d11":10.373,"h11":4.55,"t11":14.923,"d12":12.918,"h12":4.52,"t12":17.438,"d27":130.908,"h27":74.283,"y27":205.191,"y26":40.861,"y25":0.0,"chg":null},{"unit":"Я-11","note":"Дзержинского 52/1 · 540 м² · доставка зоны Я-5 с декабря 2026, зал — около 20 декабря","d1":17.855,"h1":6.164,"t1":24.019,"d2":15.493,"h2":6.783,"t2":22.275,"d3":16.709,"h3":9.43,"t3":26.139,"d4":14.824,"h4":8.983,"t4":23.806,"d5":15.559,"h5":10.659,"t5":26.218,"d6":14.55,"h6":10.795,"t6":25.345,"d7":16.079,"h7":11.735,"t7":27.814,"d8":15.214,"h8":11.362,"t8":26.576,"d9":13.923,"h9":10.393,"t9":24.316,"d10":16.476,"h10":9.462,"t10":25.938,"d11":16.269,"h11":7.163,"t11":23.432,"d12":20.591,"h12":7.551,"t12":28.143,"d27":193.542,"h27":110.479,"y27":304.02,"y26":17.963,"y25":0.0,"chg":null},{"unit":"Академия","note":"«Академия пиццы» в Я-11: 450 тыс. ₽ в месяц, разгон январь–февраль","d1":0.0,"h1":0.225,"t1":0.225,"d2":0.0,"h2":0.338,"t2":0.338,"d3":0.0,"h3":0.45,"t3":0.45,"d4":0.0,"h4":0.45,"t4":0.45,"d5":0.0,"h5":0.45,"t5":0.45,"d6":0.0,"h6":0.45,"t6":0.45,"d7":0.0,"h7":0.45,"t7":0.45,"d8":0.0,"h8":0.45,"t8":0.45,"d9":0.0,"h9":0.45,"t9":0.45,"d10":0.0,"h10":0.45,"t10":0.45,"d11":0.0,"h11":0.45,"t11":0.45,"d12":0.0,"h12":0.45,"t12":0.45,"d27":0.0,"h27":5.063,"y27":5.063,"y26":0,"y25":0.0,"chg":null},{"unit":"Сеть","note":"","d1":105.761,"h1":46.484,"t1":152.245,"d2":97.494,"h2":45.376,"t2":142.87,"d3":103.097,"h3":59.449,"t3":162.546,"d4":93.02,"h4":56.725,"t4":149.745,"d5":96.59,"h5":67.24,"t5":163.83,"d6":92.492,"h6":68.309,"t6":160.801,"d7":97.919,"h7":74.229,"t7":172.148,"d8":94.216,"h8":71.915,"t8":166.131,"d9":86.059,"h9":65.424,"t9":151.483,"d10":94.206,"h10":59.642,"t10":153.848,"d11":100.136,"h11":44.917,"t11":145.053,"d12":124.77,"h12":43.012,"t12":167.782,"d27":1185.76,"h27":702.722,"y27":1888.482,"y26":1763.75,"y25":1622.305,"chg":7.1}]}</script>
+<script>/* Мини-замена нужных функций d3 и слоя данных: страница работает без сторонних серверов */
+(function(){
+  const NS='http://www.w3.org/2000/svg';
+  class Sel{
+    constructor(n,p){this.n=n;this.p=p||null;}
+    _f(v,el,i){return typeof v==='function'?v.call(el,el.__d,i):v;}
+    each(f){this.n.forEach((el,i)=>f.call(el,el.__d,i));return this;}
+    node(){return this.n[0]||null;}
+    append(t){return new Sel(this.n.map(el=>{const c=document.createElementNS(NS,t);c.__d=el.__d;el.appendChild(c);return c;}));}
+    remove(){this.n.forEach(e=>e.remove());return this;}
+    selectAll(q){return new Sel([...this.n[0].querySelectorAll(q)],{el:this.n[0],q});}
+    select(q){const c=this.n[0].querySelector(q);if(c&&this.n[0].__d!==undefined)c.__d=this.n[0].__d;return new Sel(c?[c]:[]);}
+    data(a){if(this.n.length)throw new Error('data(): уже есть элементы '+this.p.q);this.rows=a;return this;}
+    datum(d){this.n.forEach(e=>{e.__d=d;});return this;}
+    join(t){return new Sel(this.rows.map(d=>{const c=document.createElementNS(NS,t);c.__d=d;this.p.el.appendChild(c);return c;}));}
+    text(v){this.n.forEach((el,i)=>{const x=this._f(v,el,i);el.textContent=x==null?'':x;});return this;}
+    style(k,v){this.n.forEach((el,i)=>el.style.setProperty(k,this._f(v,el,i)));return this;}
+    on(t,f){this.n.forEach(el=>el.addEventListener(t,e=>f.call(el,e,el.__d)));return this;}
+  }
+  Sel.prototype.attr=function(k,v){this.n.forEach((el,i)=>{const x=this._f(v,el,i);x==null?el.removeAttribute(k):el.setAttribute(k,x);});return this;};
+  const ext=(a,f,c)=>{let r;(a||[]).forEach((d,i)=>{const v=f?f(d,i):d;if(v!=null&&!isNaN(v)&&(r===undefined||c(v,r)))r=v;});return r;};
+  const inc=(a,b,n)=>{const s=(b-a)/Math.max(0,n),p=Math.floor(Math.log10(s)),e=s/Math.pow(10,p),
+    k=e>=Math.sqrt(50)?10:e>=Math.sqrt(10)?5:e>=Math.sqrt(2)?2:1;return p>=0?k*Math.pow(10,p):-Math.pow(10,-p)/k;};
+  const linear=()=>{let D=[0,1],R=[0,1];const s=v=>R[0]+(v-D[0])/(D[1]-D[0])*(R[1]-R[0]);
+    s.domain=a=>(D=[+a[0],+a[1]],s);s.range=a=>(R=a.slice(),s);
+    s.nice=()=>{let [a,b]=D,prev;for(let i=0;i<10;i++){const t=inc(a,b,10);if(t===prev){D=[a,b];break;}
+      if(t>0){a=Math.floor(a/t)*t;b=Math.ceil(b/t)*t;}else if(t<0){a=Math.ceil(a*t)/t;b=Math.floor(b*t)/t;}else break;prev=t;}return s;};
+    s.ticks=n=>{const t=inc(D[0],D[1],n),o=[];if(t>0){for(let i=Math.ceil(D[0]/t);i<=Math.floor(D[1]/t);i++)o.push(i*t);}
+      else{const k=-t;for(let i=Math.ceil(D[0]*k);i<=Math.floor(D[1]*k);i++)o.push(i/k);}return o;};return s;};
+  const band=point=>{let D=[],R=[0,1],pi=point?1:0,po=0,st=0,bw=0,x0=0,ix=new Map();
+    const calc=()=>{const n=D.length;st=(R[1]-R[0])/Math.max(1,n-pi+po*2);x0=R[0]+(R[1]-R[0]-st*(n-pi))*.5;bw=st*(1-pi);ix=new Map(D.map((d,i)=>[d,i]));return s;};
+    const s=d=>ix.has(d)?x0+st*ix.get(d):undefined;
+    s.domain=a=>(D=a.slice(),calc());s.range=a=>(R=a.slice(),calc());s.padding=p=>(pi=Math.min(1,p),po=p,calc());
+    s.step=()=>st;s.bandwidth=()=>bw;s.paddingInner=()=>pi;return s;};
+  window.d3={
+    select:e=>new Sel([e]),max:(a,f)=>ext(a,f,(x,y)=>x>y),min:(a,f)=>ext(a,f,(x,y)=>x<y),
+    scaleLinear:linear,scaleBand:()=>band(false),scalePoint:()=>band(true),
+    line:()=>{let X,Y;const l=a=>a.map((d,i)=>(i?'L':'M')+X(d).toFixed(2)+','+Y(d).toFixed(2)).join('');l.x=f=>(X=f,l);l.y=f=>(Y=f,l);return l;},
+    pointer:(e,el)=>{const r=el.getBoundingClientRect();return [e.clientX-r.left-el.clientLeft,e.clientY-r.top-el.clientTop];},
+    formatLocale:L=>({format:spec=>{const m=/^,\.(\d+)(~?)f$/.exec(spec);if(!m)throw new Error('формат '+spec);
+      return v=>{let s=Math.abs(+v).toFixed(+m[1]);const neg=+v<0&&+s!==0;let [a,b]=s.split('.');if(m[2]&&b)b=b.replace(/0+$/,'');
+        a=a.replace(/\B(?=(\d{3})+$)/g,'\u00a0');return (neg?L.minus:'')+a+(b?L.decimal+b:'');};}})
+  };
+  const RAW=JSON.parse(document.getElementById('plan-data').textContent),calcs={},draws={},subs=[];
+  let P={growth:0},cache={};
+  const get=id=>{if(id in RAW)return RAW[id];if(!(id in calcs))return null;
+    if(!(id in cache))cache[id]=calcs[id].fn(...calcs[id].inputs.map(get));return cache[id];};
+  const paint=n=>{if(draws[n])document.querySelectorAll('[data-draw="'+n+'"]').forEach(el=>{try{draws[n](el);}catch(e){console.error(n,e);}});};
+  const all=()=>{Object.keys(draws).forEach(paint);subs.forEach(f=>f());};
+  window.dash={
+    colors:['#2f6fbd','#e8833a','#3d9a6c'],
+    data:id=>{const d=get(id);return d?{status:'ok',data:d}:{status:'missing',data:[]};},
+    calc:(id,c)=>{calcs[id]=c;},params:()=>Object.assign({},P),
+    setParams:o=>{Object.assign(P,o);cache={};all();},
+    draw:(n,f)=>{if(f)draws[n]=f;paint(n);},onData:f=>{subs.push(f);f();},
+    setLink:id=>{try{history.replaceState(null,'','#'+id);}catch(e){}}
+  };
+  const w=new WeakMap();
+  const ro=new ResizeObserver(es=>{const names=new Set();es.forEach(e=>{const x=e.target.clientWidth;if(x&&x!==w.get(e.target)){w.set(e.target,x);names.add(e.target.getAttribute('data-draw'));}});names.forEach(paint);});
+  document.querySelectorAll('.fc-chart[data-draw]').forEach(e=>{w.set(e,e.clientWidth);ro.observe(e);});
+  window.addEventListener('load',()=>window.addEventListener('beforeprint',all));
+})();
+</script>
+<script>
+(function(){
+  const L = d3.formatLocale({decimal:',', thousands:' ', grouping:[3], currency:['',' ₽'], minus:'−'});
+  const f1 = L.format(',.1f'), f0 = L.format(',.0f');
+  const sgn = (v,d=1) => (v>0?'+':v<0?'−':'') + L.format(',.'+d+'f')(Math.abs(v));
+  window.FC = {
+    L, f1, f0, sgn,
+    fmt(v, kind){
+      if (v==null || isNaN(v)) return '—';
+      switch(kind){
+        case 'mln': return f1(v);
+        case 'mln0': return f0(v);
+        case 'pct': return sgn(v) + '%';
+        case 'pctc': return sgn(v) + '%';
+        case 'num1': return f1(v);
+        case 'int': return f0(v);
+        case 'pct1': return sgn(v);
+        default: return f1(v);
+      }
+    },
+    color(i){ return dash.colors[i % dash.colors.length]; },
+    MON: ['Янв','Фев','Мар','Апр','Май','Июн','Июл','Авг','Сен','Окт','Ноя','Дек'],
+    tip(el){
+      let t = el.querySelector(':scope > .fc-tip');
+      if (!t){ t = document.createElement('div'); t.className = 'fc-tip'; t.hidden = true; el.appendChild(t); }
+      return t;
+    },
+    place(el, tip, x, y){
+      const w = el.clientWidth, tw = tip.offsetWidth, th = tip.offsetHeight;
+      let left = x + 12; if (left + tw > w) left = Math.max(0, x - tw - 12);
+      let top = y - th - 8; if (top < 0) top = y + 12;
+      tip.style.left = left + 'px'; tip.style.top = top + 'px';
+    },
+    failed(el, text){
+      el.replaceChildren();
+      const p = document.createElement('p'); p.className = 'fc-fail'; p.textContent = text; el.appendChild(p);
+    }
+  };
+  document.querySelectorAll('.fc-sw[data-sw]').forEach(s => { s.style.background = FC.color(+s.getAttribute('data-sw')); });
+})();
+</script>
+
+<script>
+(function(){
+  const growthK = () => { const g = Number(dash.params().growth); return 1 + (isFinite(g) ? Math.max(-20, Math.min(10, g)) : 0) / 100; };
+  const scaleRows = (rows, money, pct, k) => (rows || []).map(r => {
+    const o = Object.assign({}, r);
+    money.forEach(f => { if (o[f] != null && o[f] !== '') o[f] = +o[f] * k; });
+    pct.forEach(f => { if (o[f] != null && o[f] !== '') o[f] = ((1 + o[f] / 100) * k - 1) * 100; });
+    return o;
+  });
+  const scaleParams = (rows, money, pct, totKey, k) => {
+    const out = (rows || []).map(r => {
+      const o = Object.assign({}, r);
+      if (money.includes(o.key)) o.value = +o.value * k;
+      if (pct.includes(o.key)) o.value = ((1 + o.value / 100) * k - 1) * 100;
+      return o;
+    });
+    const t = (rows || []).find(r => r.key === totKey);
+    out.push({key: 'g_delta', label: 'Сдвиг бегунком', value: t ? +t.value * (k - 1) : 0, unit: 'млн ₽'});
+    return out;
+  };
+  const MON = [];
+  for (let i = 1; i <= 12; i++) MON.push('d' + i, 'h' + i, 't' + i);
+  dash.calc('adj_params', {title: 'Итоги плана без маркетинга с бегунком', description: 'Выручка 2027 умножена на (1 + процент бегунка); заказы и чек не меняются.',
+    inputs: ['params'], fn: (params) => scaleParams(params, ['tot27','del27','hall27','price','lo','hi'], ['chg27','delchg','hallchg'], 'tot27', growthK())});
+  dash.calc('adj_mkt_params', {title: 'Итоги с маркетингом с бегунком', description: 'Выручка 2027 с маркетингом умножена на (1 + процент бегунка).',
+    inputs: ['mkt_params'], fn: (mkt_params) => scaleParams(mkt_params, ['s_tot27','s_del27','s_hall27','s_base27','s_lo','s_hi','s_gain','s_cost','s_diff'], ['s_chg27','s_delchg','s_hallchg'], 's_tot27', growthK())});
+  dash.calc('adj_months', {title: 'По месяцам без маркетинга с бегунком', description: 'Выручка 2027 по месяцам × (1 + процент бегунка).',
+    inputs: ['months'], fn: (months) => scaleRows(months, ['del27','hall27','tot27','base27','diff'], ['chg'], growthK())});
+  dash.calc('adj_mkt_months', {title: 'По месяцам с маркетингом с бегунком', description: 'Выручка 2027 с маркетингом по месяцам × (1 + процент бегунка).',
+    inputs: ['mkt_months'], fn: (mkt_months) => scaleRows(mkt_months, ['del27','hall27','tot27','base27','diff'], ['chg'], growthK())});
+  dash.calc('adj_units', {title: 'По пиццериям без маркетинга с бегунком', description: 'Выручка 2027 по пиццериям × (1 + процент бегунка).',
+    inputs: ['units'], fn: (units) => scaleRows(units, MON.concat(['d27','h27','y27','base27']), ['chg'], growthK())});
+  dash.calc('adj_mkt_units', {title: 'По пиццериям с маркетингом с бегунком', description: 'Выручка 2027 с маркетингом по пиццериям × (1 + процент бегунка).',
+    inputs: ['mkt_units'], fn: (mkt_units) => scaleRows(mkt_units, MON.concat(['d27','h27','y27','base27']), ['chg'], growthK())});
+  dash.calc('adj_weeks', {title: 'По неделям без маркетинга с бегунком', description: 'Выручка 2027 по неделям × (1 + процент бегунка).',
+    inputs: ['weeks'], fn: (weeks) => scaleRows(weeks, ['del','hall','tot','base'], [], growthK())});
+  dash.calc('adj_mkt_weeks', {title: 'По неделям с маркетингом с бегунком', description: 'Выручка 2027 с маркетингом по неделям × (1 + процент бегунка).',
+    inputs: ['mkt_weeks'], fn: (mkt_weeks) => scaleRows(mkt_weeks, ['del','hall','tot','base'], [], growthK())});
+  dash.calc('adj_bridge', {title: 'Откуда рост с бегунком', description: 'Разбор роста 2026 → 2027 плюс строка сдвига бегунком.',
+    inputs: ['bridge', 'params'], fn: (bridge, params) => {
+      const k = growthK();
+      const rows = (bridge || []).slice();
+      const t = (params || []).find(r => r.key === 'tot27');
+      if (k !== 1 && t) rows.push({kind: 'delta', step: 999, label: 'Бегунок прогноза ' + (k > 1 ? '+' : '−') + Math.round(Math.abs(k - 1) * 100) + '%', value: +t.value * (k - 1)});
+      return rows;
+    }});
+})();
+</script>
+
+<script>
+dash.draw('gval', (el) => {
+  const g = Number(dash.params().growth) || 0;
+  el.textContent = g === 0 ? '0%' : FC.sgn(g, 0) + '%';
+  el.classList.toggle('fc-up', g > 0); el.classList.toggle('fc-down', g < 0);
+});
+(function(){
+  const sync = () => {
+    const g = Number(dash.params().growth) || 0;
+    document.querySelectorAll('input.fc-range').forEach(r => { if (document.activeElement !== r) r.value = String(g); });
+  };
+  document.querySelectorAll('input.fc-range').forEach(r => r.addEventListener('input', () => dash.setParams({growth: Number(r.value)})));
+  document.querySelectorAll('.fc-sl-reset').forEach(b => b.addEventListener('click', () => { dash.setParams({growth: 0}); document.querySelectorAll('input.fc-range').forEach(r => { r.value = '0'; }); }));
+  dash.onData(sync);
+})();
+</script>
+
+<script>
+dash.draw('p', (el) => {
+  const r = dash.data(el.getAttribute('data-source') || 'params');
+  if (r.status === 'loading') { el.textContent = '—'; return; }
+  el.classList.remove('dash-skeleton');
+  if (r.status !== 'ok') { el.textContent = '—'; return; }
+  const key = (el.getAttribute('data-where') || '').replace('key=','');
+  const row = r.data.find(x => x.key === key);
+  const kind = el.getAttribute('data-fmt');
+  el.textContent = row ? FC.fmt(+row.value, kind) : '—';
+  if (kind === 'pctc' && row) { el.classList.toggle('fc-up', row.value > 0); el.classList.toggle('fc-down', row.value < 0); }
+});
+</script>
+
+<script>
+dash.draw('monthChart', (el) => {
+  const r = dash.data(el.getAttribute('data-source'));
+  if (r.status === 'loading') return;
+  if (r.status !== 'ok') { FC.failed(el, 'Помесячные данные не загрузились.'); return; }
+  const rows = r.data.slice().sort((a,b) => a.m - b.m);
+  el.replaceChildren();
+  const W = el.clientWidth || 600, H = 300;
+  const maxV = d3.max(rows, d => Math.max(+d.tot27, +d.tot26)) * 1.12;
+  const y = d3.scaleLinear().domain([0, maxV]).range([H - 24, 8]).nice();
+  const ticks = y.ticks(5);
+  const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('height', H).attr('role','img')
+    .attr('aria-label','Выручка 2027 по месяцам: доставка и ресторан столбцами, 2026 год линией');
+  const probe = svg.append('text').text(FC.f0(ticks[ticks.length-1]));
+  const ml = probe.node().getComputedTextLength() + 10; probe.remove();
+  const x = d3.scaleBand().domain(rows.map(d => d.m)).range([ml, W - 4]).padding(0.22);
+  svg.append('g').attr('class','grid').selectAll('line').data(ticks).join('line')
+    .attr('x1', ml).attr('x2', W - 4).attr('y1', d => y(d)).attr('y2', d => y(d));
+  svg.append('g').selectAll('text').data(ticks).join('text')
+    .attr('x', ml - 8).attr('y', d => y(d) + 4).attr('text-anchor','end').text(d => FC.f0(d));
+  svg.append('g').selectAll('text').data(rows).join('text')
+    .attr('x', d => x(d.m) + x.bandwidth()/2).attr('y', H - 6).attr('text-anchor','middle').text(d => FC.MON[d.m-1]);
+  const g = svg.append('g');
+  g.selectAll('rect.d').data(rows).join('rect').attr('class','d')
+    .attr('x', d => x(d.m)).attr('width', x.bandwidth())
+    .attr('y', d => y(+d.del27)).attr('height', d => y(0) - y(+d.del27)).style('fill', FC.color(0));
+  g.selectAll('rect.h').data(rows).join('rect').attr('class','h')
+    .attr('x', d => x(d.m)).attr('width', x.bandwidth())
+    .attr('y', d => y(+d.tot27)).attr('height', d => y(+d.del27) - y(+d.tot27)).style('fill', FC.color(1));
+  const line = d3.line().x(d => x(d.m) + x.bandwidth()/2).y(d => y(+d.tot26));
+  svg.append('path').datum(rows).attr('d', line).attr('fill','none').style('stroke','var(--cds-chart-reference)').attr('stroke-width', 2).attr('stroke-dasharray','4 3');
+  svg.append('g').selectAll('circle').data(rows).join('circle')
+    .attr('cx', d => x(d.m) + x.bandwidth()/2).attr('cy', d => y(+d.tot26)).attr('r', 3).style('fill','var(--cds-chart-reference)');
+  if (x.bandwidth() >= 30) {
+    svg.append('g').selectAll('text').data(rows).join('text').attr('class','lbl')
+      .attr('x', d => x(d.m) + x.bandwidth()/2).attr('y', d => Math.min(y(+d.tot27), y(+d.tot26)) - 7).attr('text-anchor','middle')
+      .text(d => FC.f0(+d.tot27));
+  }
+  const tip = FC.tip(el);
+  svg.append('g').selectAll('rect').data(rows).join('rect')
+    .attr('x', d => x(d.m) - x.step()*x.paddingInner()/2).attr('width', x.step()).attr('y', 0).attr('height', H - 20)
+    .attr('fill','transparent')
+    .on('pointermove', (ev, d) => {
+      tip.hidden = false;
+      tip.innerHTML = '';
+      const add = (txt, cls) => { const s = document.createElement('div'); if (cls) s.className = cls; s.textContent = txt; tip.appendChild(s); };
+      add(FC.MON[d.m-1] + ' 2027', null); tip.firstChild.style.fontWeight = '500';
+      add('Всего ' + FC.f1(+d.tot27) + ' млн ₽');
+      add('Доставка ' + FC.f1(+d.del27) + ' · ресторан ' + FC.f1(+d.hall27));
+      add('2026: ' + FC.f1(+d.tot26) + ' (' + d.fact26 + '), ' + FC.sgn(+d.chg) + '%', 'm');
+      add('2025: ' + FC.f1(+d.tot25), 'm');
+      if (d.base27 != null) add('Без маркетинга: ' + FC.f1(+d.base27) + ' (' + FC.sgn(+d.diff) + ')', 'm');
+      const [px, py] = d3.pointer(ev, el); FC.place(el, tip, px, py);
+    })
+    .on('pointerleave', () => { tip.hidden = true; });
+});
+</script>
+
+<script>
+dash.draw('bridge', (el) => {
+  const r = dash.data('adj_bridge');
+  if (r.status === 'loading') return;
+  if (r.status !== 'ok') { FC.failed(el, 'Разбор роста не загрузился.'); return; }
+  const rows = r.data.filter(d => d.kind === 'delta').sort((a,b) => a.step - b.step);
+  el.replaceChildren();
+  const W = el.clientWidth || 320, rowH = 52, H = rows.length * rowH + 10;
+  const ext = d3.max(rows, d => Math.abs(+d.value)) * 1.15;
+  const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('height', H).attr('role','img')
+    .attr('aria-label','Вклад факторов в изменение выручки с 2026 на 2027 год');
+  const x = d3.scaleLinear().domain([-ext, ext]).range([4, W - 4]);
+  svg.append('line').attr('x1', x(0)).attr('x2', x(0)).attr('y1', 0).attr('y2', H).style('stroke','var(--cds-chart-axis)');
+  const g = svg.selectAll('g.row').data(rows).join('g').attr('class','row').attr('transform', (d,i) => `translate(0,${i*rowH + 4})`);
+  g.append('text').attr('x', 4).attr('y', 13).attr('text-anchor', 'start').text(d => d.label);
+  g.append('rect').attr('x', d => Math.min(x(0), x(+d.value))).attr('width', d => Math.abs(x(+d.value) - x(0))).attr('y', 20).attr('height', 18)
+    .style('fill', d => d.value >= 0 ? 'var(--color-ok)' : 'var(--color-bad)').attr('opacity', 0.85);
+  g.append('text').attr('class','lbl').attr('y', 34)
+    .attr('x', d => d.value >= 0 ? x(+d.value) + 6 : x(+d.value) - 6)
+    .attr('text-anchor', d => d.value >= 0 ? 'start' : 'end')
+    .text(d => FC.sgn(+d.value));
+  g.each(function(d){
+    const t = d3.select(this).select('text.lbl'); const len = t.node().getComputedTextLength();
+    const xv = x(+d.value);
+    if (d.value >= 0 && xv + 6 + len > W) t.attr('x', xv - 6).attr('text-anchor','end').style('fill','var(--color-bg)');
+    if (d.value < 0 && xv - 6 - len < 0) t.attr('x', xv + 6).attr('text-anchor','start').style('fill','var(--color-bg)');
+  });
+});
+</script>
+
+<script>
+document.querySelectorAll('select.unit-mode').forEach(s => s.addEventListener('change', () => dash.draw('unitTable')));
+dash.draw('unitTable', (el) => {
+  const r = dash.data(el.getAttribute('data-source'));
+  el.replaceChildren();
+  if (r.status === 'loading') return;
+  if (r.status !== 'ok') { const c = el.createCaption(); c.textContent = 'Данные по пиццериям не загрузились.'; c.className = 'fc-fail'; return; }
+  const sel = el.closest('section') && el.closest('section').querySelector('select.unit-mode');
+  const m = sel ? sel.value : 't';
+  const yearField = m === 't' ? 'y27' : m === 'd' ? 'd27' : 'h27';
+  const thead = el.createTHead(), hr = thead.insertRow();
+  const th = (txt, field) => { const c = document.createElement('th'); c.textContent = txt; if (field) c.setAttribute('data-field', field); hr.appendChild(c); };
+  th('Пиццерия', 'unit');
+  FC.MON.forEach((mn, i) => th(mn, m + (i+1)));
+  th('2027', yearField);
+  if (m === 't') { th('2026', 'y26'); th('к 2026', 'chg'); }
+  const tb = el.createTBody();
+  const rows = r.data.filter(d => m === 't' || +d[yearField] > 0.0005);
+  rows.forEach(d => {
+    const tr = tb.insertRow(); tr.setAttribute('data-key', encodeURIComponent(d.unit));
+    if (d.unit === 'Сеть') tr.className = 'tot';
+    const u = tr.insertCell(); u.className = 'u'; u.textContent = d.unit;
+    if (d.note) { const s = document.createElement('span'); s.textContent = d.note; u.appendChild(s); }
+    for (let i = 1; i <= 12; i++) { const c = tr.insertCell(); const v = +d[m + i]; c.textContent = v > 0.0005 ? FC.f1(v) : '—'; }
+    const y = tr.insertCell(); y.className = 'y'; y.textContent = FC.f1(+d[yearField]);
+    if (m === 't') {
+      const a = tr.insertCell(); a.textContent = +d.y26 > 0.0005 ? FC.f1(+d.y26) : '—';
+      const c = tr.insertCell();
+      if (d.chg == null) c.textContent = 'новая';
+      else { c.textContent = FC.sgn(+d.chg) + '%'; c.className = d.chg >= 0 ? 'fc-up' : 'fc-down'; }
+    }
+  });
+});
+</script>
+
+<script>
+dash.draw('weekChart', (el) => {
+  const r = dash.data(el.getAttribute('data-source'));
+  if (r.status === 'loading') return;
+  if (r.status !== 'ok') { FC.failed(el, 'Недельные данные не загрузились.'); return; }
+  const rows = r.data.slice().sort((a,b) => a.n - b.n);
+  el.replaceChildren();
+  const W = el.clientWidth || 600, H = 300;
+  const maxV = d3.max(rows, d => Math.max(+d.tot, d.tot26 == null ? 0 : +d.tot26)) * 1.08;
+  const y = d3.scaleLinear().domain([0, maxV]).range([H - 24, 8]).nice();
+  const ticks = y.ticks(5);
+  const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('height', H).attr('role','img')
+    .attr('aria-label','Выручка 2027 по неделям: доставка и ресторан столбцами, факт 2026 той же недели линией');
+  const probe = svg.append('text').text(FC.f0(ticks[ticks.length-1]));
+  const ml = probe.node().getComputedTextLength() + 10; probe.remove();
+  const x = d3.scaleBand().domain(rows.map(d => d.n)).range([ml, W - 2]).padding(0.15);
+  svg.append('g').attr('class','grid').selectAll('line').data(ticks).join('line')
+    .attr('x1', ml).attr('x2', W - 2).attr('y1', d => y(d)).attr('y2', d => y(d));
+  svg.append('g').selectAll('text').data(ticks).join('text')
+    .attr('x', ml - 8).attr('y', d => y(d) + 4).attr('text-anchor','end').text(d => FC.f0(d));
+  const firsts = []; let last = 0;
+  rows.forEach(d => { const mo = +d.from.slice(5,7); if (mo !== last) { firsts.push({n: d.n, mo}); last = mo; } });
+  const every = x.step() * 4.3 < 26 ? 2 : 1;
+  svg.append('g').selectAll('text').data(firsts.filter((d,i) => i % every === 0)).join('text')
+    .attr('x', d => x(d.n)).attr('y', H - 6).attr('text-anchor','start').text(d => FC.MON[d.mo-1]);
+  svg.append('g').selectAll('rect.d').data(rows).join('rect').attr('class','d')
+    .attr('x', d => x(d.n)).attr('width', x.bandwidth()).attr('y', d => y(+d.del)).attr('height', d => y(0) - y(+d.del)).style('fill', FC.color(0)).attr('opacity', d => d.days < 7 ? 0.45 : 1);
+  svg.append('g').selectAll('rect.h').data(rows).join('rect').attr('class','h')
+    .attr('x', d => x(d.n)).attr('width', x.bandwidth()).attr('y', d => y(+d.tot)).attr('height', d => y(+d.del) - y(+d.tot)).style('fill', FC.color(1)).attr('opacity', d => d.days < 7 ? 0.45 : 1);
+  const fact = rows.filter(d => d.tot26 != null);
+  svg.append('path').datum(fact).attr('d', d3.line().x(d => x(d.n) + x.bandwidth()/2).y(d => y(+d.tot26)))
+    .attr('fill','none').style('stroke','var(--cds-chart-reference)').attr('stroke-width', 1.5);
+  const fmtD = s => { const [yy,mm,dd] = s.split('-'); return +dd + '.' + mm; };
+  const tip = FC.tip(el);
+  svg.append('g').selectAll('rect').data(rows).join('rect')
+    .attr('x', d => x(d.n) - x.step()*x.paddingInner()/2).attr('width', x.step()).attr('y', 0).attr('height', H - 20).attr('fill','transparent')
+    .on('pointermove', (ev, d) => {
+      tip.hidden = false; tip.innerHTML = '';
+      const add = (txt, cls) => { const s = document.createElement('div'); if (cls) s.className = cls; s.textContent = txt; tip.appendChild(s); };
+      add('Неделя ' + d.n + ' · ' + fmtD(d.from) + '–' + fmtD(d.to) + (d.days < 7 ? ' (' + d.days + ' дн.)' : '')); tip.firstChild.style.fontWeight = '500';
+      add('Всего ' + FC.f1(+d.tot) + ' млн ₽ · ' + FC.f1(d.tot / d.days) + ' в день');
+      add('Доставка ' + FC.f1(+d.del) + ' · ресторан ' + FC.f1(+d.hall));
+      if (d.base != null) add('Без маркетинга: ' + FC.f1(+d.base), 'm');
+      if (d.tot26 != null) add('Факт 2026: ' + FC.f1(+d.tot26) + ', ' + FC.sgn((d.tot/d.tot26 - 1)*100) + '%', 'm');
+      const [px, py] = d3.pointer(ev, el); FC.place(el, tip, px, py);
+    })
+    .on('pointerleave', () => { tip.hidden = true; });
+});
+</script>
+
+<script>
+dash.draw('weekTable', (el) => {
+  const r = dash.data(el.getAttribute('data-source'));
+  el.replaceChildren();
+  if (r.status === 'loading') return;
+  if (r.status !== 'ok') { const c = el.createCaption(); c.textContent = 'Недельные данные не загрузились.'; c.className = 'fc-fail'; return; }
+  const hr = el.createTHead().insertRow();
+  [['Неделя','n'],['С','from'],['По','to'],['Доставка','del'],['Ресторан','hall'],['Всего','tot'],['Факт 2026','tot26']].forEach(([t,f]) => {
+    const c = document.createElement('th'); c.textContent = t; c.setAttribute('data-field', f); hr.appendChild(c);
+  });
+  const tb = el.createTBody();
+  const fmtD = s => { const [yy,mm,dd] = s.split('-'); return dd + '.' + mm; };
+  r.data.slice().sort((a,b) => a.n - b.n).forEach(d => {
+    const tr = tb.insertRow(); tr.setAttribute('data-key', String(d.n));
+    [String(d.n), fmtD(d.from), fmtD(d.to), FC.f1(+d.del), FC.f1(+d.hall), FC.f1(+d.tot), d.tot26 == null ? '—' : FC.f1(+d.tot26)]
+      .forEach((v, i) => { const c = tr.insertCell(); c.textContent = v; if (i === 5) c.className = 'y'; });
+  });
+});
+</script>
+
+<script>
+(function(){
+  const ASSUME = ['p_del','p_hall','o_del','o_hall','r10d','ya10hall_jul','ya11hall','ya11del','transfer','academy','novdec'];
+  const SENS = ['sens_o','sens_el','sens_11'];
+  const L2 = v => FC.L.format(',.2~f')(v);
+  const unitFmt = (row) => {
+    const v = +row.value;
+    if (row.unit === '%') return FC.sgn(v) + '%';
+    if (row.unit === 'млн ₽') return (row.key === 'novdec' ? FC.sgn(v) : FC.f1(v)) + ' млн ₽';
+    if (row.unit === 'млн ₽ в мес') return FC.f1(v) + ' млн ₽ в мес.';
+    if (row.unit === 'млн ₽ за год') return FC.f1(v) + ' млн ₽ за год';
+    if (row.unit === '% выручки' || row.unit === '% эффекта в январе' || row.unit === '% выручки в июле') return L2(v) + ' ' + row.unit;
+    return FC.f0(v) + ' ' + row.unit;
+  };
+  const table = (el, keys, cols, sens, src) => {
+    const r = dash.data(src || 'adj_params');
+    el.replaceChildren();
+    if (r.status === 'loading') return;
+    if (r.status !== 'ok') { const c = el.createCaption(); c.textContent = 'Допущения не загрузились.'; c.className = 'fc-fail'; return; }
+    const hr = el.createTHead().insertRow();
+    cols.forEach(([t,f]) => { const c = document.createElement('th'); c.textContent = t; c.setAttribute('data-field', f); hr.appendChild(c); });
+    const tb = el.createTBody();
+    keys.forEach(k => {
+      const row = r.data.find(x => x.key === k); if (!row) return;
+      const tr = tb.insertRow(); tr.setAttribute('data-key', k);
+      const a = tr.insertCell(); a.textContent = row.label;
+      if (sens && row.why && row.why !== 'Насколько сдвинется год') { const s = document.createElement('div'); s.className = 'fc-note'; s.textContent = row.why; a.appendChild(s); }
+      const b = tr.insertCell(); b.className = 'n'; b.textContent = sens ? (k === 'sens_el' ? '−' : '±') + FC.f1(+row.value) + ' млн ₽' : unitFmt(row);
+      if (!sens) { const c = tr.insertCell(); c.textContent = row.why || ''; }
+    });
+  };
+  dash.draw('assump', el => table(el, ASSUME, [['Допущение','label'],['Значение','value'],['Почему так','why']], false));
+  dash.draw('sens', el => table(el, SENS, [['Если ошибёмся','label'],['Год сдвинется на','value']], true));
+  dash.draw('massump', el => table(el, ['a_g','a_u','a_ramp','a_peak','a_disc','a_theirs'], [['Допущение','label'],['Значение','value'],['Откуда','why']], false, 'adj_mkt_params'));
+})();
+</script>
+
+<script>
+dash.draw('backtest', (el) => {
+  const r = dash.data('backtest');
+  el.replaceChildren();
+  if (r.status === 'loading') return;
+  if (r.status !== 'ok') { const c = el.createCaption(); c.textContent = 'Проверка не загрузилась.'; c.className = 'fc-fail'; return; }
+  const hr = el.createTHead().insertRow();
+  [['Прогноз от','cut'],['На период','period'],['Прогноз','fc'],['Факт','act'],['Ошибка','err']].forEach(([t,f]) => {
+    const c = document.createElement('th'); c.textContent = t; c.setAttribute('data-field', f); hr.appendChild(c);
+  });
+  const tb = el.createTBody();
+  r.data.forEach(d => {
+    const tr = tb.insertRow(); tr.setAttribute('data-key', encodeURIComponent(d.cut));
+    [d.cut, d.period, FC.f1(+d.fc), FC.f1(+d.act), FC.sgn(+d.err) + '%'].forEach(v => { const c = tr.insertCell(); c.textContent = v; });
+  });
+});
+</script>
+
+<script>
+dash.draw('lflChart', (el) => {
+  const r = dash.data(el.getAttribute('data-source'));
+  if (r.status === 'loading') return;
+  if (r.status !== 'ok') { FC.failed(el, 'Данные по заказам не загрузились.'); return; }
+  const rows = r.data.slice().sort((a,b) => a.period < b.period ? -1 : 1);
+  el.replaceChildren();
+  const W = el.clientWidth || 600, H = 300, mb = 24;
+  const keys = [['lfl_del',0],['lfl_hall',1],['yoy_all',2]];
+  const vals = rows.flatMap(d => keys.map(k => +d[k[0]]));
+  const y = d3.scaleLinear().domain([Math.min(-20, d3.min(vals)), Math.max(20, d3.max(vals))]).range([H - mb, 8]).nice();
+  const ticks = y.ticks(6);
+  const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('height', H).attr('role','img')
+    .attr('aria-label','LFL заказов доставки и ресторана и рост всех заказов сети по месяцам 2025–2027');
+  const probe = svg.append('text').text('−20%'); const ml = probe.node().getComputedTextLength() + 10; probe.remove();
+  const x = d3.scalePoint().domain(rows.map(d => d.period)).range([ml + 4, W - 6]);
+  const fi = rows.findIndex(d => d.y === 2027);
+  svg.append('rect').attr('x', x(rows[fi].period) - x.step()/2).attr('y', 8).attr('width', W - 6 - x(rows[fi].period) + x.step()/2).attr('height', H - mb - 8)
+    .style('fill', 'var(--cds-chart-muted)').attr('opacity', 0.12);
+  svg.append('g').attr('class','grid').selectAll('line').data(ticks).join('line').attr('x1', ml).attr('x2', W - 6).attr('y1', d => y(d)).attr('y2', d => y(d));
+  svg.append('line').attr('x1', ml).attr('x2', W - 6).attr('y1', y(0)).attr('y2', y(0)).style('stroke','var(--cds-chart-axis)');
+  svg.append('g').selectAll('text').data(ticks).join('text').attr('x', ml - 8).attr('y', d => y(d) + 4).attr('text-anchor','end').text(d => FC.sgn(d,0) + '%');
+  svg.append('g').selectAll('text').data(rows.filter(d => d.m === 1 || d.m === 7)).join('text')
+    .attr('x', d => x(d.period)).attr('y', H - 6).attr('text-anchor','middle').text(d => (d.m === 1 ? 'Янв ' : 'Июл ') + String(d.y).slice(2));
+  keys.forEach(([k, ci]) => {
+    const line = d3.line().x(d => x(d.period)).y(d => y(+d[k]));
+    svg.append('path').datum(rows.slice(0, fi)).attr('d', line).attr('fill','none').style('stroke', FC.color(ci)).attr('stroke-width', 2);
+    svg.append('path').datum(rows.slice(fi - 1)).attr('d', line).attr('fill','none').style('stroke', FC.color(ci)).attr('stroke-width', 2).attr('stroke-dasharray','5 4');
+  });
+  const tip = FC.tip(el);
+  svg.append('g').selectAll('rect').data(rows).join('rect')
+    .attr('x', d => x(d.period) - x.step()/2).attr('width', x.step()).attr('y', 0).attr('height', H - mb).attr('fill','transparent')
+    .on('pointermove', (ev, d) => {
+      tip.hidden = false; tip.innerHTML = '';
+      const add = (txt, cls) => { const s = document.createElement('div'); if (cls) s.className = cls; s.textContent = txt; tip.appendChild(s); };
+      add(d.label + ' · ' + d.kind); tip.firstChild.style.fontWeight = '500';
+      add('LFL доставки ' + FC.sgn(+d.lfl_del) + '%');
+      add('LFL ресторана ' + FC.sgn(+d.lfl_hall) + '%');
+      add('LFL всех заказов ' + FC.sgn(+d.lfl_all) + '%');
+      add('Все заказы сети ' + FC.sgn(+d.yoy_all) + '%');
+      const [px, py] = d3.pointer(ev, el); FC.place(el, tip, px, py);
+    })
+    .on('pointerleave', () => { tip.hidden = true; });
+});
+dash.draw('lflTable', (el) => {
+  const r = dash.data(el.getAttribute('data-source'));
+  el.replaceChildren();
+  if (r.status === 'loading') return;
+  if (r.status !== 'ok') { const c = el.createCaption(); c.textContent = 'Данные по заказам не загрузились.'; c.className = 'fc-fail'; return; }
+  const hr = el.createTHead().insertRow();
+  [['Месяц','label'],['','kind'],['LFL доставки','lfl_del'],['LFL ресторана','lfl_hall'],['LFL всех','lfl_all'],['Все заказы сети','yoy_all']].forEach(([t,f]) => {
+    const c = document.createElement('th'); c.textContent = t; c.setAttribute('data-field', f); hr.appendChild(c);
+  });
+  const tb = el.createTBody();
+  r.data.slice().sort((a,b) => a.period < b.period ? -1 : 1).forEach(d => {
+    const tr = tb.insertRow(); tr.setAttribute('data-key', d.period);
+    const a = tr.insertCell(); a.textContent = d.label;
+    const b = tr.insertCell(); b.textContent = d.kind;
+    ['lfl_del','lfl_hall','lfl_all','yoy_all'].forEach(k => { const c = tr.insertCell(); c.textContent = FC.sgn(+d[k]) + '%'; c.className = +d[k] >= 0 ? 'fc-up' : 'fc-down'; });
+  });
+});
+</script>
+
+<script>
+(function(){
+  const panes = () => document.querySelectorAll('.fc-tab');
+  const btns = () => document.querySelectorAll('.fc-tabbtn');
+  const show = (id, link) => {
+    panes().forEach(p => { p.hidden = p.id !== id; });
+    btns().forEach(b => b.setAttribute('aria-selected', String(b.getAttribute('data-tab') === id)));
+    if (link) dash.setLink(id);
+  };
+  btns().forEach(b => b.addEventListener('click', () => show(b.getAttribute('data-tab'), true)));
+  if (location.hash === '#marketing') show('marketing', false);
+  let before = null;
+  window.addEventListener('beforeprint', () => { if (before === null) { before = [...panes()].map(p => p.hidden); panes().forEach(p => { p.hidden = false; }); } });
+  window.addEventListener('afterprint', () => { if (before !== null) { [...panes()].forEach((p, i) => { p.hidden = before[i]; }); before = null; } });
+})();
+</script>
+
+</body></html>
